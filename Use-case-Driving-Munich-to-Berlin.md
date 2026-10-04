@@ -191,7 +191,7 @@ server's own gazetteer, the result also carries
 `_meta.sources` on the answer you actually got.**
 
 The full register:
-[`SOURCES.md`](https://github.com/mavrovde/viafrei-bridge/blob/main/SOURCES.md),
+[`SOURCES.md`](https://github.com/mavrovde/viafrei-mcp/blob/main/SOURCES.md),
 or the live resource `viafrei://attribution`.
 
 ## Next

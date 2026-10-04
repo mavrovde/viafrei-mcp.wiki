@@ -12,8 +12,8 @@ and no quota to negotiate.
 | HTTP+SSE (legacy) | `https://mcp.viafrei.de/sse` | your client speaks only the older HTTP transport |
 | stdio | `npx -y viafrei` | your client speaks neither, only stdio |
 
-Protocol version `2025-06-18`. The server identifies itself as `viafrei`
-version `1.3.16` and advertises tools, resources (with `subscribe`), prompts and
+Protocol version `2025-06-18`. The server identifies itself as `viafrei`,
+with the current release as its version, and advertises tools, resources (with `subscribe`), prompts and
 logging.
 
 ## Do I need the npm package?

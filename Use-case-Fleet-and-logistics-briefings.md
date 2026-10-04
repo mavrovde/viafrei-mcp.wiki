@@ -323,10 +323,10 @@ not a source for any answer here and will not be while that licence stands.
 **If you are not certain your product is a consumer-information service under
 § 47k GWB**, that is a question for the publisher and the Bundeskartellamt, not
 one this page can answer for you. The full statement is in
-[`SOURCES.md`](https://github.com/mavrovde/viafrei-bridge/blob/main/SOURCES.md),
+[`SOURCES.md`](https://github.com/mavrovde/viafrei-mcp/blob/main/SOURCES.md),
 and a report about data being redistributed where it should not be is welcome
 through the private channel in
-[`SECURITY.md`](https://github.com/mavrovde/viafrei-bridge/blob/main/SECURITY.md)
+[`SECURITY.md`](https://github.com/mavrovde/viafrei-mcp/blob/main/SECURITY.md)
 — it is treated as a licence report, not a bug.
 
 Everything else you fetch is fine to put in the briefing, with its line attached.

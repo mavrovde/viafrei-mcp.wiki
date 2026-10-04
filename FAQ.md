@@ -28,7 +28,7 @@ number, and inventing one here would be worse than saying so.
 | `find_roadworks_ahead` | 1 road per call, 90-day window, 20 sites |
 | `find_cheapest_fuel` | radius ≤ 25 km, ≤ 10 stations — **the provider's terms, not ours** |
 | `find_charging_station` | radius ≤ 25 km, ≤ 10 sites |
-| `find_parking` | radius ≤ 25 km, ≤ 10 facilities |
+| `find_parking` | radius ≤ 25 km, ≤ 10 facilities per list — share-alike sources (ODbL, CC BY-SA) come back as a separate list |
 | `find_nearby` | radius ≤ 15 km, up to 3 per category |
 | `find_place` | ≤ 10 results, radius ≤ 200 km |
 | `find_poi` | ≤ 10 results, radius ≤ 50 km |
@@ -122,7 +122,7 @@ is read and the loader exists; nothing came back for a `car_park` on 2026-09-27)
 ## Can I use this commercially?
 
 **It depends on the source, and the answer is in
-[`SOURCES.md`](https://github.com/mavrovde/viafrei-bridge/blob/main/SOURCES.md)** —
+[`SOURCES.md`](https://github.com/mavrovde/viafrei-mcp/blob/main/SOURCES.md)** —
 per publisher, with the licence and the exact attribution line. The authoritative,
 always-current version is the resource `viafrei://attribution` on the server; if
 the two disagree, the resource is right.
@@ -218,7 +218,7 @@ limit of what these documents state.
 is not documented in this repository**, and this page will not guess at it. If that
 matters for your deployment — and for some it will — **ask the maintainer**:
 smavrov@web.de, or open a
-[discussion](https://github.com/mavrovde/viafrei-bridge/discussions) on the
+[discussion](https://github.com/mavrovde/viafrei-mcp/discussions) on the
 repository. A privacy question deserves an answer from the person who can give a
 binding one, not an inference from a wiki page.
 
@@ -226,7 +226,7 @@ binding one, not an inference from a wiki page.
 
 Three channels, and picking the right one matters.
 
-**1. An issue** — <https://github.com/mavrovde/viafrei-bridge/issues>
+**1. An issue** — <https://github.com/mavrovde/viafrei-mcp/issues>
 
 For a bug in the bridge, a tool that fails, a wrong answer, a documentation error.
 One template is worth knowing about before you need it: **"the answer was wrong or
@@ -235,13 +235,13 @@ that answers confidently with the *wrong thing* is not, and that report cannot b
 obtained any other way. Include what you asked and what came back.
 
 **2. A discussion** —
-<https://github.com/mavrovde/viafrei-bridge/discussions>
+<https://github.com/mavrovde/viafrei-mcp/discussions>
 
 For a question, an idea, "is this the right tool for X", or anything that is not
 yet a defect.
 
 **3. The private security advisory form** —
-<https://github.com/mavrovde/viafrei-bridge/security/advisories/new>
+<https://github.com/mavrovde/viafrei-mcp/security/advisories/new>
 
 **Never open a public issue, discussion or pull request for a key, a token, a
 password, a certificate or a private URL** — a public report *is* the disclosure.
@@ -268,5 +268,5 @@ is treated as a licence matter, not a bug.
 ## Anything else?
 
 - **[[Connecting your assistant]]** — every client and transport.
-- **[[Tools at a glance]]** — all 18 tools, 10 resources, 2 templates, 9 prompts.
+- **[[Tools at a glance]]** — all 20 tools, 10 resources, 2 templates, 9 prompts.
 - **[[Roadmap]]** — what is intended next, without dates.

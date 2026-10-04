@@ -3,7 +3,7 @@
 > **These are intentions, not commitments. There are no dates on this page, and
 > nothing here is a promise.** Priorities change, a data licence can close a door,
 > and a feed that looked ready can turn out not to be. What is real today is the
-> catalogue on the running server — 18 tools at version `1.3.16` — and
+> catalogue on the running server — 20 tools today — and
 > **[[Tools at a glance]]** describes that. Everything below may change, slip or
 > be dropped.
 
@@ -111,7 +111,7 @@ that opened it and no inbox, no SMS and no webhook.
 ## How to influence it
 
 Open an issue or a discussion on
-[mavrovde/viafrei-bridge](https://github.com/mavrovde/viafrei-bridge/issues).
+[mavrovde/viafrei-mcp](https://github.com/mavrovde/viafrei-mcp/issues).
 
 The single most useful report is **"the answer was wrong or useless"** — there is
 an issue template for it. A tool that fails is something the server sees for
@@ -120,7 +120,7 @@ report cannot be obtained any other way. Include what you asked and what came
 back.
 
 Anything key-shaped goes through the private channel in
-[`SECURITY.md`](https://github.com/mavrovde/viafrei-bridge/blob/main/SECURITY.md)
+[`SECURITY.md`](https://github.com/mavrovde/viafrei-mcp/blob/main/SECURITY.md)
 instead — never a public issue.
 
 ## Next

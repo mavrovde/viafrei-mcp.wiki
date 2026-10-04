@@ -197,7 +197,7 @@ server's gazetteer, the result also names `osm` in `_meta.sources` and carries
 the question, to know.
 
 Full register:
-[`SOURCES.md`](https://github.com/mavrovde/viafrei-bridge/blob/main/SOURCES.md)
+[`SOURCES.md`](https://github.com/mavrovde/viafrei-mcp/blob/main/SOURCES.md)
 and `viafrei://attribution`.
 
 ## Next

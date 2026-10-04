@@ -241,7 +241,7 @@ alterations made to them, under ODbL 1.0 with a single licence notice covering t
 two. The server states the offer in `viafrei://attribution`, and
 `viafrei://addresses` reports what the address table holds per Bundesland, with the
 extract date. An issue on the
-[repository](https://github.com/mavrovde/viafrei-bridge/issues) reaches the
+[repository](https://github.com/mavrovde/viafrei-mcp/issues) reaches the
 maintainers, and the server's own register names the contact route as well.
 
 Practically, for a local-guide agent:
@@ -270,7 +270,7 @@ And the general rule, which applies here as everywhere: when a result carries
 of the data, not a caption.
 
 Full register:
-[`SOURCES.md`](https://github.com/mavrovde/viafrei-bridge/blob/main/SOURCES.md),
+[`SOURCES.md`](https://github.com/mavrovde/viafrei-mcp/blob/main/SOURCES.md),
 or the live resource `viafrei://attribution`, which is authoritative if the two
 ever disagree.
 

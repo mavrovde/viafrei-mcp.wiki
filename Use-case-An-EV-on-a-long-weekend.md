@@ -224,7 +224,7 @@ publicly, you owe your recipients the same offer ViaFrei makes under ODbL § 4.6
 maintainers.
 
 Full register:
-[`SOURCES.md`](https://github.com/mavrovde/viafrei-bridge/blob/main/SOURCES.md).
+[`SOURCES.md`](https://github.com/mavrovde/viafrei-mcp/blob/main/SOURCES.md).
 
 ## Next
 
