@@ -28,6 +28,14 @@
 - [[Use case Hotels and tourist information desks]]
 - [[Use case Getting thousands to an event]]
 
+### Quality
+
+- [[Test rounds]]
+- [[Test round 2026-10-07 v1.8.29]]
+- [[Test round 2026-10-06 v1.8.17]]
+- [[Test round 2026-10-04 v1.7.0]]
+- [[Test round 2026-09-21 v0.1.1]]
+
 ### Endpoint
 
 `https://mcp.viafrei.de/mcp`
