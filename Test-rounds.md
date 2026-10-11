@@ -10,23 +10,26 @@ Before and during the beta we ask the **production** server large batches of rea
 | [[Test round 2026-10-07 v1.8.29]] | 1.8.29 | 1000 | **The same 1000 questions again**, same order, same answer key | The same measures, so the two rounds compare directly |
 | [[Test round 2026-10-09 v1.9.6]] | 1.9.6 | 300 | A fast round: 300 of those 1000 questions, three blind assistants, random order | The same measures, compared question by question with 1.8.29 |
 | [[Test round 2026-10-11 v1.9.13]] | 1.9.13 | 300 | One model asked, a different model graded; 260 questions shared with 1.9.6, fuel left out | The same measures, plus whether the assistant's final answer was faithful to the server's |
+| [[Test round 2026-10-11 v1.9.17]] | 1.9.17 | 2995 | 2995 new questions, generated at random over every tool and all 16 Länder; ten askers and graders in parallel, fuel left out | The same measures, plus who caused each defect: the server, the asker or the key |
 
 ## The trend
 
 The 1.8 rounds asked the same 1000 questions, and the 1.9.6 round asked 300 of them, graded the same way. The 1.9.13 round shares 260 questions with 1.9.6. Each bracket gives the earlier round's figure on the same questions:
 
-| Measure | 1.8.17 | 1.8.29 | 1.9.6 (300; 1.8.29 on the same 300) | **1.9.13** (300; 1.9.6 on the same 260) |
-|---|---:|---:|---:|---:|
-| Right tool | 99.1 % | 99.6 % | 99.7 % (100 %) | **99.0 %** (100 %) |
-| Right arguments | 98.1 % | 98.6 % | 99.3 % (98.6 %) | **84.6 %** (99.6 %) |
-| Correct and complete answer | 73.9 % | 91.6 % | 96.1 % (90.5 %) | **99.6 %** (97.1 %) |
-| Credit line on every answer with data | 99.9 % | 100 % | 100 % (100 %) | **100 %** (100 %) |
-| Answer in the asked language | 94.0 % | 99.8 % | 100 % (99.7 %) | **87.0 %** (100 %) |
-| Major findings | 200 | 71 | 12 (27) | **13** (8) |
-| Critical findings | 12 | 0 | 0 (0) | **1** (0) |
-| Latency per call, median / p95 | 394 / 4285 ms | 455 / 3255 ms | 529 / 3571 ms | **447 / 2487 ms** |
+| Measure | 1.8.17 | 1.8.29 | 1.9.6 (300; 1.8.29 on the same 300) | **1.9.13** (300; 1.9.6 on the same 260) | 1.9.17 (2995 new) |
+|---|---:|---:|---:|---:|---:|
+| Right tool | 99.1 % | 99.6 % | 99.7 % (100 %) | **99.0 %** (100 %) | 98.9 % |
+| Right arguments | 98.1 % | 98.6 % | 99.3 % (98.6 %) | **84.6 %** (99.6 %) | 96.6 % |
+| Correct and complete answer | 73.9 % | 91.6 % | 96.1 % (90.5 %) | **99.6 %** (97.1 %) | 94.8 % |
+| Credit line on every answer with data | 99.9 % | 100 % | 100 % (100 %) | **100 %** (100 %) | 100 % |
+| Answer in the asked language | 94.0 % | 99.8 % | 100 % (99.7 %) | **87.0 %** (100 %) | 99.1 % |
+| Major findings | 200 | 71 | 12 (27) | **13** (8) | 145 (94 server) |
+| Critical findings | 12 | 0 | 0 (0) | **1** (0) | 1 |
+| Latency per call, median / p95 | 394 / 4285 ms | 455 / 3255 ms | 529 / 3571 ms | **447 / 2487 ms** | 413 / 1772 ms |
 
 In 1.9.13 the arguments and language figures fell because the asking model left out the optional `language` argument on 40 English calls; the server's answers were the most accurate yet. Every 1.9.13 major finding was the asker's, and its one critical finding is a timeout, which earlier rounds counted as major. See [[Test round 2026-10-11 v1.9.13]].
+
+1.9.17 asked 2995 **new** questions, built to stress place lookup (landmarks, street addresses, districts, border points, typos), so its column does not compare with the re-asked sets before it. Its server findings fall into thirteen causes, all planned for 2.0. See [[Test round 2026-10-11 v1.9.17]].
 
 The two earlier rounds measured different things, so only some of their numbers line up:
 
