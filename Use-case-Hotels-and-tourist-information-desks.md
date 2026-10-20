@@ -74,17 +74,18 @@ a well-informed receptionist would read a departure board.
   plan "from the hotel to the trade fair with two changes".
 - **A weather forecast.** It gives official warnings in force (storm, snow, ice,
   heat), not "will it be sunny on Saturday".
-- **A bus and tram timetable, yet.** `get_departures` (planned times for any
-  stop) is listed, but it returns no departures until the national timetable
-  is loaded. Until then, live boards come from `get_train_departures`, for DB
-  railway stations only.
+- **A timetable for next month.** `get_departures` gives planned times at any
+  bus, tram or train stop, with live delays where they are held, up to 3 days
+  ahead; live railway boards come from `get_train_departures`. For a trip weeks
+  away, the operator's own timetable is the answer.
 - **A guide to the city's car parks.** Parking answers come from the operators
   that publish data, at most 10 sites per list, with share-alike sources
   (ODbL, CC BY-SA) in a separate list. Today most of what ViaFrei holds is motorway lorry parking,
   and live free-space counts exist only where an operator publishes them. Your
   own parking information is still the best answer for your own guests.
-- **A city-street traffic service.** Traffic covers motorways and federal roads,
-  which in a city means the urban motorways.
+- **A complete city-street traffic service.** Traffic covers motorways and federal roads everywhere, and city streets and
+  Landesstraßen where the city or Land publishes its own feed (Berlin, Hamburg
+  and Köln among them; `viafrei://coverage` lists them all).
 - **A notification service.** It sends no e-mail, SMS or push messages.
 
 ## The rules that come with the data
@@ -116,7 +117,8 @@ The full list is published as the resource `viafrei://attribution` and in
   service so that it degrades gracefully if an answer is unavailable.
 - **Fair use.** A guest asking a question is exactly what it is for. A lobby
   screen that refreshes every thirty seconds is not.
-- **Coverage varies by source.** Fuel covers a limited set of stations. Charging
+- **Coverage varies by source.** Fuel prices are fetched when a guest asks, on the
+  publisher's terms, so the first answer for a new area can take a moment. Charging
   availability is live only for operators who publish it; "no status" means
   unknown, never free.
 - **Answers are informational.** Driving-rule answers are sourced and dated, and

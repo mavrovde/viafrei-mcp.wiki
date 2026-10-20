@@ -1,8 +1,7 @@
 # Tools at a glance
 
-**20 tools, 10 resources, 2 resource templates, 9 prompts — first captured from
-production on 2026-09-27; `find_fuel_station` and `get_departures` added from the
-catalogue of 2026-10-04.**
+**22 tools, 10 resources, 2 resource templates, 9 prompts — the catalogue of
+server 2.2.14 (2026-10-20).**
 
 The running server is the only source of truth: connect any MCP client and call
 `tools/list`. This page is a readable copy of that snapshot, written for a person
@@ -21,7 +20,7 @@ Two things are true of every tool:
 
 Times are Europe/Berlin. Coordinates are WGS 84.
 
-## The 20 tools
+## The 22 tools
 
 Where "Required" is blank, the tool still needs to be told *where* — pass one of
 `place` or `lat`+`lon` (and, for the road tools, `road`).
@@ -30,21 +29,23 @@ Where "Required" is blank, the tool still needs to be told *where* — pass one 
 |---|---|---|---|
 | `check_autobahn_traffic` | What is happening on these motorways right now — jams, slow traffic, closures and roadworks in force this minute, with delay and speed. Up to 5 roads in one call. ~5 min old. | `roads` (1–5) | `kinds` (`warning`, `closure`, `roadworks`), `limit` (1–50, def 10), `cursor` |
 | `check_road_status` | Is this one road open, closed or restricted — now and over the coming days. The tool to use for "komme ich durch?" at any hour. | — (`road`, or `place` / `lat`+`lon`) | `road` (one motorway or B-road), `horizon_days` (0–14, def 3), `limit` (1–11) |
-| `find_roadworks_ahead` | What roadworks are *planned* on one motorway between two dates, with the section, direction, restriction and start/end. Bundesautobahnen only. | `road` | `from`, `to` (`YYYY-MM-DD`, window ≤ 90 days), `limit` (1–20) |
+| `find_roadworks_ahead` | What roadworks are *planned* between two dates on one motorway, one Bundes- or Landesstraße in NI, BW, MV, SN or TH (in BY Bundesstraßen only), or on a city's streets by place: section, direction, restriction and start/end. One road or place per call. | — (`road` or `place`) | `from`, `to` (`YYYY-MM-DD`, window ≤ 92 days), `limit` (1–20, def 10) |
 | `find_parking` | Where to stop or leave the car near a place or along a motorway, with total spaces and — where the operator publishes it — how many are free now and how old that reading is. At most 10 sites per list; share-alike sources (ODbL, CC BY-SA) come back as a separate list, not merged into one nearest-N. | — (`place`, `lat`+`lon`, or `road`) | `road`, `kind` (`rest_area`, `car_park`, `park_and_ride`, `truck`), `radius_km` (1–25, def 10), `only_with_free_spaces`, `limit` (1–10) |
 | `find_charging_station` | Where an EV can charge nearby: operator, connector types, maximum power, price per kWh where published, and how many points are free right now where the operator publishes status. | — (`place` or `lat`+`lon`) | `connector` (`ccs2`, `type2`, `chademo`), `min_power_kw` (1–1000), `radius_km` (1–25, def 10), `only_available`, `limit` (1–10) |
 | `find_cheapest_fuel` | What one fuel grade costs at the cheapest stations around a place, with brand, address, distance and whether they are open. Consumer information only. | — (`place` or `lat`+`lon`) | `fuel` (`e5`, `e10`, `diesel`; def `e10`), `radius_km` (1–25, def 5), `limit` (1–10) |
 | `find_fuel_station` | Which filling station: around a place under any combination of filters — grade, brand, name, open now, open at a time you name, open 24 h — sorted by distance, price or name. Every result carries the attribution and the MTS-K note, and says how old each price and opening-hours claim is. Consumer information only. | — (`place` or `lat`+`lon`) | `fuel` (`e5`, `e10`, `diesel`), `brand`, `name`, `open_now`, `open_at` (`HH:MM` or `YYYY-MM-DD HH:MM`), `whole_day`, `sort` (`distance`, `price`, `name`), `radius_km` (1–25, def 5), `limit` (1–10) |
+| `find_hydrogen_station` | Where a fuel-cell car, lorry or bus can refuel: hydrogen stations nearest first, with operator, address, pumps (700 bar car, 350 bar truck/bus), opening hours where published and the record's age. No live availability or price is published. LPG and CNG are not held. | — (`place` or `lat`+`lon`) | `vehicle` (`car`, `truck`), `radius_km` (1–150, def 50), `limit` (1–10, def 5) |
 | `find_place` | Which place a name actually refers to — every match with its kind, official key (AGS/RS), population, English name and coordinate. The tool that tells twenty Neustadts apart. | `query` | `kind` (`city`, `district`, `admin`, `station`, `stop`, `motorway`, `junction`), `near`, `lat`+`lon`, `radius_km` (1–200), `limit` (1–10) |
 | `find_poi` | Where a named business or landmark is — company, shop, clinic, hotel — with its address, category and coordinate. Part of the name is enough, and brands match too. | `name` | `in` (a town — far faster than nationwide), `near`, `lat`+`lon`, `category` (`office`, `amenity`, `shop`, `tourism`, `healthcare`, `leisure`, `industrial`, `building`), `radius_km` (1–50, def 10), `limit` (1–10) |
 | `find_address` | The coordinate of a street address, plus what OpenStreetMap holds at that door. Needs a street and house number with a town or postcode. | `query` | `limit` (1–5, def 3) |
 | `describe_location` | Where a coordinate is, in words: the nearest address, settlement, Kreis, administrative area and motorway junction, each with its own distance. | `lat`, `lon` | — |
 | `find_nearby` | What is around this point in one glance — fuel, EV charging, parking, the nearest railway station and the nearest motorway junction, each with its distance. | — (`place` or `lat`+`lon`) | `radius_km` (1–15, def 5), `categories` (`fuel`, `charging`, `parking`, `station`, `junction`) |
+| `find_sharing` | Where to rent a shared bike nearby: bike-sharing stations with bikes and free docks now, and free-floating bikes around, with distance and data age (nextbike networks, Donkey Republic). E-scooters are not covered. | — (`place` or `lat`+`lon`) | `radius_km` (0.1–5, def 1), `only_available` (def true), `limit` (1–20, def 8) |
 | `get_driving_rules` | What the law expects of a driver in Germany: low-emission zones and the Feinstaubplakette, speed limits, winter tyres, alcohol, tolls, the Sunday lorry ban, mandatory equipment, emergencies and electric cars. Sourced and dated; not legal advice. | — | `topic` (`lez`, `speed`, `winter`, `alcohol`, `toll`, `truck_ban`, `equipment`, `emergency`, `ev`), `city` (narrows `lez`, adds the per-city caveat for `ev`) |
 | `check_transit_disruption` | Whether a region's buses and trains are running normally right now: the share of trips more than 5 minutes late, trips with a cancelled stop, the trend against the previous window, and how many trips that rests on. Region-wide only — never one line. | — (`region` or `lat`+`lon`) | `window_min` (5–120, def 60) |
 | `check_weather_warnings` | Which official DWD warnings are in force for a place — storm, snow, ice, heavy rain, thunderstorm, heat — with the DWD's own Warnstufe 1–4, the area, the validity window and the official text unaltered. | — (`place` or `lat`+`lon`) | `min_level` (0–4, def 0) |
 | `get_train_departures` | What leaves this railway station next: time, line, destination, platform, delay and cancellations. An ambiguous station name comes back as a list. | — (`station` or `eva_no`) | `eva_no`, `when` (ISO-8601 with offset), `duration_min` (5–120, def 60), `limit` (1–15) |
-| `get_departures` | Scheduled departures from any German public-transport stop — bus, tram, U-Bahn, S-Bahn, train, ferry — with line, destination, platform. Planned times only; window 48 h, 15 per call. **Listed, but today it returns no departures: the national timetable is not loaded yet, and the tool says so.** Use `get_train_departures` for live boards at DB stations meanwhile. | — (`stop` or `stop_id`) | `stop_id`, `when` (ISO-8601 with offset), `duration_min` (5–1440, def 60), `modes` (`rail`, `subway`, `tram`, `bus`, `ferry`), `limit` (1–15) |
+| `get_departures` | Scheduled departures from any German public-transport stop — bus, tram, U-Bahn, S-Bahn, train, ferry — with line, destination and platform, and a live delay or cancellation per row where one is held. Also the tool for another day or a time more than two hours away. Up to 3 days ahead, 15 per call; no A-to-B journeys. | — (`stop` or `stop_id`) | `stop_id`, `when` (ISO-8601 with offset), `duration_min` (5–1440, def 60), `modes` (`rail`, `subway`, `tram`, `bus`, `ferry`), `limit` (1–15, def 10) |
 | `check_station_facilities` | Whether a station's lifts and escalators are working right now — each one, where it is, its state, and the operator's own explanation. Out-of-service first. | — (`station` or `eva_no`) | `facility` (`any`, `elevator`, `escalator`), `limit` (1–50, def 20) |
 | `watch_situation` | Be told when something changes instead of asking again — a road reopening, a stop running late, a warning coming into force, a charge point turning free. Session-scoped. | `kind`, `key` | `hours` (0.25–24, def 3), `until` (ISO-8601), `condition` |
 | `stop_watch` | End a watch this conversation opened, so no further change notifications arrive for it. | — (`watch_id` or `uri`) | — |

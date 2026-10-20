@@ -80,7 +80,7 @@ you can hand `tools/list` to your model as it is. A few examples of how
 | *Is the A73 open this weekend?* | `check_road_status` with `road: "A73"`, `horizon_days: 3` |
 | *Any roadworks on the A3 between now and Sunday?* | `find_roadworks_ahead` with `road: "A3"`, `from`, `to` |
 | *When does the next train leave Nürnberg Hbf?* | `get_train_departures` with `station: "Nürnberg Hbf"` |
-| *When does the bus go from Bamberg, ZOB on Sunday morning?* | `get_departures` with `stop: "Bamberg, ZOB"`, `when` — **today it answers "timetable not loaded"**, see below |
+| *When does the bus go from Bamberg, ZOB on Sunday morning?* | `get_departures` with `stop: "Bamberg, ZOB"`, `when` — planned times, with a live delay where one is held |
 | *Is the lift at Bamberg station working? I use a wheelchair.* | `check_station_facilities` with `station: "Bamberg"` |
 | *Do I need a sticker to drive into Munich?* | `get_driving_rules` with `topic: "lez"`, `city: "München"` |
 | *CCS charger with 150 kW near Würzburg?* | `find_charging_station` with `place: "Würzburg"`, `connector: "ccs2"`, `min_power_kw: 150` |
@@ -147,15 +147,16 @@ The authoritative register is the resource `viafrei://attribution`. Read
   departure board is not a timetable search. Your app should not pretend
   otherwise. The **[[Roadmap]]** says what is intended.
 - **Departure windows.** `get_train_departures` covers railway stations, with
-  live delays, up to 2 hours ahead and at most 15 rows. `get_departures` is
-  meant for any stop (bus, tram, U-Bahn, ferry) with **planned** times from the
-  national timetable, up to 48 hours ahead. **Today it is listed but returns no
-  departures: it answers that the timetable is not loaded yet.** Don't present
-  it to users as working; route rail questions to `get_train_departures` and
-  pass the "not loaded" sentence on for everything else.
+  live delays, up to 2 hours ahead and at most 15 rows. `get_departures`
+  covers any stop (bus, tram, U-Bahn, S-Bahn, train, ferry) with **planned** times
+  from the national timetable and a live delay or cancellation per row where one
+  is held, up to 3 days ahead and 15 rows per call. Route a railway station's
+  trains now or later today to `get_train_departures`, and everything else —
+  another day, a bus, a tram — to `get_departures`.
 - **No forecast, no tickets, no fares.** Weather means official warnings.
-- **Traffic is motorways and federal roads.** In cities that means the urban
-  motorways, not city streets.
+- **Traffic covers motorways and federal roads everywhere, and city streets and
+  Landesstraßen where the city or Land publishes its own feed (Berlin, Hamburg
+  and Köln among them; `viafrei://coverage` lists them all).**
 - **Parking free counts only where published.** Most German parking publishes no
   live occupancy. "No count" is unknown, never full. Each `find_parking` list
   holds at most 10 sites, and share-alike sources (ODbL, CC BY-SA) come back as a

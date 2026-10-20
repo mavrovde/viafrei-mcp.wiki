@@ -80,11 +80,13 @@ time word at all.
 ### 3. Roadworks for the week — `find_roadworks_ahead`
 
 ```json
-{ "road": "A3", "from": "2026-09-28", "to": "2026-10-04", "limit": 20, "language": "de" }
+{ "road": "A3", "from": "2026-10-26", "to": "2026-11-01", "limit": 20, "language": "de" }
 ```
 
-One road per call, Bundesautobahnen only (no Bundesstraßen, no city streets),
-window at most 90 days, at most 20 sites ordered by planned start. Resolve *"this
+One road or place per call — a motorway, a Bundes- or Landesstraße where the Land
+publishes its works (Niedersachsen, Baden-Württemberg, Mecklenburg-Vorpommern,
+Sachsen, Thüringen; in Bayern Bundesstraßen), or a city's streets by `place` —
+window at most 92 days, at most 20 sites ordered by planned start. Resolve *"this
 week"* into real dates yourself — the argument takes `YYYY-MM-DD`.
 
 Every site it found is in the structured result; the readable text prints the
@@ -128,9 +130,13 @@ old that reading is. Two honest notes for a dispatcher UI:
   live occupancy *and* currently reports a space, and the result says how many
   were dropped. Use it only when somebody insists — otherwise it hides most of
   Germany.
-- Town car parks (`kind: "car_park"`) do **not** answer on the public service as
-  of 2026-09-27. The licence is read and the loader exists; nothing comes back
-  yet. Do not promise a Parkhaus.
+- Town car parks (`kind: "car_park"`) answer from the city and operator feeds
+  that publish them. Where a city publishes positions only, there is no count —
+  say so rather than promise a free space.
+- For a lorry's route through a town, `check_road_status` with
+  `vehicle: "lorry"` names height, weight and through-traffic limits and priority
+  routes where a city or region publishes them (NRW, Bremen, Frankfurt RheinMain,
+  Köln, Dresden and Hamburg among them).
 
 ### 6. Stop polling — `watch_situation` and `stop_watch`
 

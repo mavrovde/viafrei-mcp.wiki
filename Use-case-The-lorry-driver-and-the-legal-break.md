@@ -99,10 +99,14 @@ Breakdowns happen. Two things help in that moment:
   their capacity. "No count" means unknown, never full.
 - **Parking comes in lists of up to 10.** Each list holds at most 10 sites, and
   sites from share-alike sources (ODbL, CC BY-SA) come back as their own separate list with their own attribution line, so an answer is not one merged "nearest ten".
-- **Traffic covers motorways and federal roads.** In cities that means the urban
-  motorways, not the streets in between.
-- **Fuel coverage is limited.** ViaFrei watches a limited set of stations on the
-  publisher's terms, so a station may be missing. Prices are shown to the person
+- **Traffic covers motorways and federal roads everywhere, and city streets and
+  Landesstraßen where the city or Land publishes its own feed (Berlin, Hamburg
+  and Köln among them; `viafrei://coverage` lists them all).** For a lorry, `check_road_status` with
+  `vehicle: "lorry"` adds the height, weight and through-traffic limits and the
+  priority routes where a city or region publishes them.
+- **Fuel prices are fetched when asked.** ViaFrei asks the publisher for the
+  stations around the place in question, on its terms, so the first answer for a
+  new area can take a moment and a station that reports nothing may be missing. Prices are shown to the person
   who asked, for their own decision, and nothing more.
 - **Watches stay in the conversation.** No SMS, no e-mail. At most 10 at a time,
   for up to 24 hours each (3 by default). A road is watched as a whole, not one

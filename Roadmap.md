@@ -3,70 +3,96 @@
 > **These are intentions, not commitments. There are no dates on this page, and
 > nothing here is a promise.** Priorities change, a data licence can close a door,
 > and a feed that looked ready can turn out not to be. What is real today is the
-> catalogue on the running server — 20 tools today — and
+> catalogue on the running server — **22 tools** at version 2.2.14 — and
 > **[[Tools at a glance]]** describes that. Everything below may change, slip or
 > be dropped.
 
-## 1.4 — conformance, geocoding, and getting from A to B
+## Where it stands
 
-Three strands, in the order they matter to someone building on the service.
+The 2.2 line is complete. In short, what the releases so far brought:
 
-### MCP conformance hardening
+| Line | What it added |
+|---|---|
+| 1.4–1.5 | protocol conformance, the OpenStreetMap address and place pipeline for all 16 Länder |
+| 1.6–1.7 | the public site [viafrei.de](https://viafrei.de) with live cards, lorry parks, Niedersachsen roadworks |
+| 1.8–1.9 | stabilisation, shared bikes (`find_sharing`), lift and escalator status beyond Deutsche Bahn |
+| 2.0 | a site that follows your location: the cards of one place, place pages, a news page |
+| 2.1 | new national feeds through Mobilithek, the motorway pages, seven site languages |
+| 2.2 | cities and Länder in their own words (city traffic, roadworks and parking from their open data), lorry restrictions and priority routes, step-free stops and platforms |
 
-Tightening the server's behaviour against the specification rather than against
-the clients that happen to work today. The practical goal is that a conforming
-MCP client meets no surprises: transport edge cases, session handling, error
-shapes, capability negotiation, and the parts of the protocol that only bite when
-a client does something unusual. Nothing about this changes the tools you call —
-it changes how reliably an unfamiliar client can call them.
+The details of every release are in the
+[CHANGELOG](https://github.com/mavrovde/viafrei-mcp/blob/main/CHANGELOG.md) and
+on the [releases page](https://github.com/mavrovde/viafrei-mcp/releases). How
+well the answers hold up is measured in large rounds of real questions against
+production: see **[[Test rounds]]**.
 
-### The OpenStreetMap geocoding pipeline
+## 2.3 — fix what the rounds found, more sources, more languages
 
-Address and point-of-interest lookup works today and covers all sixteen Länder
-(measured 2026-09-27). What 1.4 is about is the **pipeline** behind it: how the
-extract is staged, imported, scoped per Land and refreshed, so that coverage is a
-maintained property rather than a state somebody achieved once. The visible
-consequence should be fresher data and fewer "that door is not in OpenStreetMap
-under the spelling you used" misses — plus the per-Land coverage that
-`viafrei://addresses` already reports staying honest as the data moves.
+### Answers that say exactly what is known
 
-### A connection and journey surface
+The latest checks found answers that were right in substance and wrong in what
+they implied. Two examples: a parking answer that led with a park-and-ride site
+33 km away while car parks stood 150 m from the centre, and a city where no
+operator publishes occupancy being described as having "no free spaces". 2.3
+puts these right as national rules, not per-town patches. It also brings the
+findings of the latest test round, singular and plural in every language, and
+clearer labels where the map data names only an operator.
 
-**Today the tools do not answer "how do I get from A to B."** That is worth saying
-plainly, because it is the question people assume a transport service answers:
+### Reliability behind the scenes
 
-- `get_train_departures` is a **departure board** — what leaves this station next.
-  The tool refuses a window over 120 minutes precisely because a board is not a
-  timetable search.
-- The `plan_commute` prompt takes a `to_station`, and it uses it only to pick the
-  right departures out of the board. It does not become a journey planner.
-- `check_transit_disruption` answers about a **region**, never a line, a trip or a
-  stop.
-- Nothing chains legs, nothing changes trains, nothing tells you which platform to
-  walk to next.
+One scheduler and control plane for every source, so that freshness, retries and
+provider limits follow one rule everywhere. Ownership of every stored record made
+explicit, so one part of the system can never retire another part's data.
+Continuous monitoring with alarms. A current runtime (Node.js 24 LTS).
 
-1.4 intends to add a connection/journey surface so that question can be answered
-properly. What it will look like as an MCP tool — its name, its arguments, what a
-result carries — is not decided, so nothing is described here. When it exists it
-will be in the catalogue on the server, which is the only place worth reading for
-what the tools are.
+### More data
 
-## 1.5 — the public face, in two languages
+- **Charging:** more operators' live AFIR data (eliso, ELU Mobility, Eulektro,
+  ENERANDO and Chargepool), and static-only operators shown when they are the
+  nearest.
+- **Roadworks:** short-duration works on motorways, and Hessen Mobil's works on
+  Landes- and Bundesstraßen. Wider coverage of Bundes- and Landesstraßen in
+  Nordrhein-Westfalen.
+- **Public transport:** rail-replacement buses labelled as such, and fuller
+  station facilities at the largest hubs.
 
-### The landing page
+### More languages, and easier to find
 
-A public page at [viafrei.de](https://viafrei.de) that explains the service to
-someone who has not heard of MCP, with the live national traffic digest already
-behind that address as its centrepiece.
+Fifteen more site languages, among them French, Spanish, Dutch, Polish, Italian,
+Czech and Hungarian. ViaFrei listed in every popular MCP directory, with each
+new version reaching every accepted directory automatically, and a
+machine-readable server card at a well-known address on both hosts.
 
-### A fully multilingual surface
+## 2.4 — the next round of sources
 
-Every tool already takes `language` (`de` | `en`) and answers in the language of
-the question; place names, station names and road numbers are never translated.
-1.5 is about the rest of the surface — the pages, the documentation, the digest,
-the operational panels — being genuinely German **and** English rather than
-English with translations bolted on. Two first-class languages, not one plus a
-fallback.
+- **Parking:** occupancy from more cities (Wiesbaden, Konstanz, Würzburg,
+  Amberg, Gelsenkirchen, Heidelberg, Trier) and park-and-ride occupancy in the
+  Region Hannover.
+- **Lorries:** lorry spaces at motorway rest areas (federal and Bavarian), and
+  more private lorry parks.
+- **Roads:** the Autobahn GmbH's strategic rerouting, Hamburg's traffic state
+  with its forecast, Leipzig's street restrictions, and road weather and winter
+  service in Nordrhein-Westfalen, Bayern and Hamburg.
+- **Public transport:** departures and delays from regional journey planners
+  (Baden-Württemberg, Rhein-Main), and service alerts for Köln.
+- **Charging:** three more AFIR operators.
+- **Operations:** backups that fit the host, kept off-site as well.
+
+## 3.0 — ViaFrei on the home screen
+
+Every live card of the site as a widget: Android, iPhone and iPad, macOS and the
+Windows 11 widget board. Each widget shows one panel for one place, with its
+sources credited as on the site, behind a small read-only interface.
+
+## Still not on the list: "how do I get from A to B"
+
+**The tools do not plan journeys**, and that is worth saying plainly because it
+is the question people assume a transport service answers.
+`get_train_departures` and `get_departures` are departure boards: what leaves
+here next. `check_transit_disruption` answers for a region, never a single trip.
+Nothing chains legs or changes trains. A connection and journey surface stays an
+intention for a later line. When it exists it will be in the catalogue on the
+server, which is the only place worth reading for what the tools are.
 
 ## What it will not become
 
@@ -86,13 +112,13 @@ That is partly a product decision and partly not a decision at all:
   licence to receive the data at all. See
   **[[Use case Fleet and logistics briefings]]** for what that means in a real
   product.
-- **Several other sources carry conditions that travel.** DELFI realtime is
-  CC BY-SA 4.0 and its share-alike follows anything derived from it.
-  OpenStreetMap-derived results are ODbL 1.0, and a Derivative Database owes
-  recipients the same § 4.6 offer ViaFrei makes. Autobahn GmbH publishes openly but
-  publishes no reuse licence text, so redistribution beyond showing the answer is
-  an open question with the publisher rather than something the absence of a licence
-  permits.
+- **Several other sources carry conditions that travel.** DELFI realtime and a
+  number of city and Land datasets are CC BY-SA, and share-alike follows anything
+  derived from them. OpenStreetMap-derived results are ODbL 1.0, and a Derivative
+  Database owes recipients the same § 4.6 offer ViaFrei makes. Autobahn GmbH
+  publishes openly but publishes no reuse licence text, so redistribution beyond
+  showing the answer is an open question with the publisher rather than something
+  the absence of a licence permits.
 - **The tools are shaped for people, deliberately.** A departure board caps at 15
   departures. Fuel caps at 10 stations inside 25 km. `check_autobahn_traffic` takes
   five roads. Those ceilings are the provider's terms and the product's intent
@@ -105,8 +131,8 @@ That is partly a product decision and partly not a decision at all:
   client reads from `tools/list`.
 
 Also not planned: a weather **forecast** (official warnings only), tickets or
-fares, per-line realtime, and outbound alerting — a watch reaches the conversation
-that opened it and no inbox, no SMS and no webhook.
+fares, and outbound alerting — a watch reaches the conversation that opened it
+and no inbox, no SMS and no webhook.
 
 ## How to influence it
 
@@ -126,4 +152,5 @@ instead — never a public issue.
 ## Next
 
 - **[[Tools at a glance]]** — what exists today.
+- **[[Test rounds]]** — how the answers are measured.
 - **[[FAQ]]** — the questions this page raises.

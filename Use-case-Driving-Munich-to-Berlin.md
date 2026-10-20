@@ -74,10 +74,11 @@ jetzt*, `1` for *tonight*, `3` (the default) for *this drive*.
 ### 3. Roadworks on a date — `find_roadworks_ahead`
 
 ```json
-{ "road": "A9", "from": "2026-09-29", "to": "2026-10-03", "language": "de" }
+{ "road": "A9", "from": "2026-10-30", "to": "2026-11-03", "language": "de" }
 ```
 
-One road per call, Bundesautobahnen only, window at most 90 days. Use it when a
+One road or place per call: a motorway, a Bundes- or Landesstraße where a Land
+publishes its works, or a city's streets by `place`. Window at most 92 days. Use it when a
 date is named, when the question says *geplant*, or when someone asks how long a
 site will last. It returns the section and direction as published, what is
 restricted, and the start and end. Resolve *"next Friday"* into a real date
@@ -134,14 +135,12 @@ an all-clear it cannot stand behind.
 { "place": "Berlin", "radius_km": 10, "limit": 5, "language": "de" }
 ```
 
-**Be honest with your users about what `find_parking` returns today.** The
-licence for station car parks is read and the loader exists, but nothing on the
-public service answers with a town `car_park` as of 2026-09-27 — what comes back
-is motorway lorry parking and unclassified sites. A facility that publishes no
-occupancy is reported as *no count published*, never as zero free spaces. If
-your product promises "a Parkhaus in Berlin-Mitte", that promise is ahead of the
-data. The `plan_arrival_parking` prompt exists and works; it simply reflects the
-same coverage.
+**Be honest with your users about what `find_parking` knows.** It returns town
+car parks, park-and-ride sites, lorry parks and, in some cities, disabled-badge
+bays, nearest first. Live free-space counts exist only where the operator
+publishes them, and many cities publish positions and capacity only. A facility
+without a reading is reported as *no count published*, never as zero free spaces
+and never as full. The `plan_arrival_parking` prompt works the same way.
 
 ## What you get back
 

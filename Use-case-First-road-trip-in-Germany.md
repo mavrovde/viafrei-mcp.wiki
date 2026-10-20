@@ -108,8 +108,9 @@ Ana reads it once on the sofa on Thursday. That is the best time to read it.
 
 - **Warnings, not forecasts.** ViaFrei gives official DWD weather warnings. It
   does not say whether Saturday will be sunny.
-- **Traffic means motorways and federal roads.** City streets are not covered.
-  In a city you get the urban motorways.
+- **Traffic covers motorways and federal roads everywhere, and city streets and
+  Landesstraßen where the city or Land publishes its own feed (Berlin, Hamburg
+  and Köln among them; `viafrei://coverage` lists them all).** Elsewhere a city means its urban motorways.
 - **The rules are curated and dated, not legal advice.** For a fine or a court
   case, the official text is what counts.
 - **Answers come in German or English.** Place names and road numbers are never

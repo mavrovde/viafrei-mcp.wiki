@@ -91,16 +91,17 @@ reachable from any MCP-capable assistant through one URL.
   traffic plan, the police or your shuttle operator.
 - **A journey planner.** It shows departures and road states. It does not route
   15,000 people.
-- **A source for city streets or event diversions.** Traffic covers motorways
-  and federal roads. A temporary closure of the road in front of your gate is
-  not in it.
+- **A source for event diversions.** Traffic covers motorways and federal roads everywhere, and city streets and
+  Landesstraßen where the city or Land publishes its own feed (Berlin, Hamburg
+  and Köln among them; `viafrei://coverage` lists them all).
+  A temporary closure of the road in front of your gate is in it only if the
+  city publishes it there.
 - **A forecast.** Official weather warnings only.
 - **A broadcaster.** It sends no SMS, e-mail or push messages. Your own channels
   do that.
-- **Bus and shuttle timetables, today.** Train departures at DB stations are
-  live, up to 2 hours ahead (`get_train_departures`). `get_departures`, for
-  planned times at any bus or tram stop, is listed but returns no departures
-  until the national timetable is loaded. Even then it reaches 48 hours ahead,
+- **Timetables weeks ahead.** Train departures at DB stations are live, up to
+  2 hours ahead (`get_train_departures`). `get_departures` gives planned times at
+  any bus or tram stop, with live delays where they are held, up to 3 days ahead —
   not the festival weekend three weeks from now. Your shuttle timetable stays
   yours to publish.
 

@@ -3,6 +3,16 @@
 **Straight answers, including the ones that are "we do not publish a number for
 that".**
 
+**On this page:** [Is it free?](#is-it-really-free) ·
+[Is it finished?](#is-it-finished) · [Where do I find it?](#where-do-i-find-it) ·
+[Limits](#what-are-the-limits) · [Languages](#which-languages) ·
+[What does it cover?](#what-does-it-cover-and-what-not) ·
+[A source is down](#what-happens-when-a-source-is-down) ·
+[How good are the answers?](#how-good-are-the-answers) ·
+[Commercial use](#can-i-use-this-commercially) ·
+[The npm package](#why-is-there-an-npm-package-at-all) ·
+[Logging](#is-my-query-logged) · [Reporting](#how-do-i-report-a-problem)
+
 ## Is it really free?
 
 Yes. No API key, no account, no sign-up, no quota to negotiate. Point a client at
@@ -13,27 +23,48 @@ than a forever promise — the honest version is that it is free today, there is
 nothing to sign, and nothing on this wiki says what happens after stabilisation
 because nothing has been decided.
 
+## Is it finished?
+
+No. **ViaFrei is in beta.** Sources are still being added, and answers and
+coverage change from release to release. When a decision depends on a closure, a
+departure or a price, confirm it with the source the answer's attribution line
+names. The server's own instructions tell assistants the same thing.
+
+## Where do I find it?
+
+- **The endpoint:** `https://mcp.viafrei.de/mcp` (Streamable HTTP; `/sse` for
+  older clients). Setup per client is in **[[Connecting your assistant]]**.
+- **The site:** [viafrei.de](https://viafrei.de) shows the same data as live
+  cards for any place in Germany.
+- **Directories:** the Official MCP Registry (`de.viafrei/mcp`), Smithery, Glama,
+  the TensorBlock MCP Index, awesome-remote-mcp-servers, and npm (`viafrei`). The
+  current list with links is in the
+  [README](https://github.com/mavrovde/viafrei-mcp#where-to-find-viafrei).
+
 ## What are the limits?
 
 There is **fair use** and there are **per-tool ceilings**. The ceilings are
 documented because they are part of the tool contract; the fair-use line is not a
 number, and inventing one here would be worse than saying so.
 
-**Per-tool ceilings** (these are the real caps, from the tool schemas):
+**Per-tool ceilings** (read from the tool schemas of server 2.2.14):
 
 | tool | ceiling |
 |---|---|
 | `check_autobahn_traffic` | 5 roads per call, 50 events |
-| `check_road_status` | 1 road per call, 14 days ahead, 11 entries |
-| `find_roadworks_ahead` | 1 road per call, 90-day window, 20 sites |
-| `find_cheapest_fuel` | radius ≤ 25 km, ≤ 10 stations — **the provider's terms, not ours** |
+| `check_road_status` | 1 road or place per call, 14 days ahead, 11 entries |
+| `find_roadworks_ahead` | 1 road or place per call, 92-day window, 20 sites |
+| `find_cheapest_fuel`, `find_fuel_station` | radius ≤ 25 km, ≤ 10 stations — **the provider's terms, not ours** |
 | `find_charging_station` | radius ≤ 25 km, ≤ 10 sites |
+| `find_hydrogen_station` | radius ≤ 150 km, ≤ 10 stations |
 | `find_parking` | radius ≤ 25 km, ≤ 10 facilities per list — share-alike sources (ODbL, CC BY-SA) come back as a separate list |
+| `find_sharing` | radius ≤ 5 km, ≤ 20 stations |
 | `find_nearby` | radius ≤ 15 km, up to 3 per category |
 | `find_place` | ≤ 10 results, radius ≤ 200 km |
-| `find_poi` | ≤ 10 results, radius ≤ 50 km |
+| `find_poi` | ≤ 25 results, radius ≤ 50 km |
 | `find_address` | ≤ 5 results |
 | `get_train_departures` | ≤ 15 departures, window ≤ 120 min |
+| `get_departures` | ≤ 15 departures, window ≤ 24 h, up to 3 days ahead |
 | `check_station_facilities` | ≤ 50 facilities |
 | `check_transit_disruption` | window ≤ 120 min, region-wide only |
 | `watch_situation` | ≤ 10 watches at once, ≤ 24 h each (3 h default), session-scoped |
@@ -41,10 +72,11 @@ number, and inventing one here would be worse than saying so.
 Several of those are deliberate: a departure board above 15 is refused because
 that is a dataset and not a board, and the fuel caps are set by the publisher.
 
-**One provider limit you can hit indirectly:** MTS-K sets a **minimum interval per
-station** for fuel prices, and its terms make needless querying a real risk to the
+**One provider limit you can hit indirectly:** fuel prices are fetched from MTS-K
+when someone asks, and the next question in the same area is answered from that
+fetch for a while. The provider's terms make needless querying a real risk to the
 access itself — attempts to pull the data in bulk are blocked and the key
-deactivated. So do not loop `find_cheapest_fuel`. Ask when somebody is about to buy
+deactivated. So do not loop the fuel tools. Ask when somebody is about to buy
 fuel, which is the only thing that licence permits anyway.
 
 **Fair use, qualitatively:** a briefing that runs once in the morning is fine; the
@@ -58,12 +90,11 @@ and none is invented here.
 
 ## Which languages?
 
-**German and English.** Every tool takes `language` (`de` | `en`, default `de`) and
-answers in that language — not translated out of one house language.
-
-Set it on every call to the language the person is writing in. The default is only
-the fallback for when the language is genuinely unclear, and an English question
-answered in German is a wrong answer.
+**The tools answer in German and English.** Every tool takes `language`
+(`de` | `en`, default `de`) and answers in that language — not translated out of
+one house language. Set it on every call to the language the person is writing
+in. The default is only the fallback for when the language is genuinely unclear,
+and an English question answered in German is a wrong answer.
 
 Place names, station names and road numbers are **never** translated in either
 direction. In English the German term is kept in parentheses so the person
@@ -74,8 +105,28 @@ The nine prompts all take `language` too. Bilingual resources
 `viafrei://rules/electric-driving`, `viafrei://emergency`) carry both languages in
 one document.
 
-Making the rest of the surface — pages, digest, panels — genuinely bilingual is a
-1.5 intention; see **[[Roadmap]]**.
+**The site speaks seven:** German, English, Russian, Bulgarian, Ukrainian,
+Romanian and Turkish, each page in one language only. More site languages are
+planned; see **[[Roadmap]]**.
+
+## What does it cover, and what not?
+
+**Covered, Germany-wide:** motorway traffic, closures and roadworks; fuel
+prices; EV charging and hydrogen; parking (car parks, park-and-ride, lorry parks,
+disabled-badge bays); train boards and scheduled departures at any stop;
+regional public-transport punctuality; lifts and escalators at stations; official
+DWD weather warnings; places, addresses and points of interest; German driving
+rules, including low-emission zones.
+
+**Covered where a city or Land publishes it:** traffic messages and roadworks on
+Bundes-, Landes- and city streets, lorry restrictions and priority routes, live
+car-park occupancy, step-free stops and platforms. The resource
+**`viafrei://coverage`** lists, feed by feed, what can be answered right now and
+what is deliberately not covered.
+
+**Not covered:** journeys from A to B (the tools are departure boards, not a
+planner), tickets and fares, weather forecasts (official warnings only),
+e-scooters, LPG and CNG, and anywhere outside Germany.
 
 ## What happens when a source is down?
 
@@ -98,10 +149,12 @@ shows up in specific behaviours worth knowing:
   retry.
 - **`find_place` returns candidates rather than guessing** when a name is
   ambiguous.
+- **An error carries a reason code** (for example `not_found` or
+  `invalid_input`), so a client can tell a wrong argument from a missing place.
 
 **Freshness is stated per tool, where the tool states it.**
-`check_autobahn_traffic` says its data is **~5 min old**. `find_cheapest_fuel`
-names the age of any price over an hour old, and `find_parking` gives the age of an
+`check_autobahn_traffic` says its data is **~5 min old**. The fuel tools name the
+age of any price over an hour old, and `find_parking` gives the age of an
 occupancy reading. No global freshness figure is published, and none is invented
 here.
 
@@ -114,10 +167,13 @@ Two resources answer the question directly:
   right now, with licence, cadence and freshness per feed, **plus what is
   deliberately not covered**.
 
-And some things are thinner than they will be, stated rather than hidden: fuel
-covers a limited set of stations on the publisher's terms, and `find_parking`
-answers today with motorway lorry parking rather than town car parks (the licence
-is read and the loader exists; nothing came back for a `car_park` on 2026-09-27).
+## How good are the answers?
+
+Measured, not claimed. Before and during the beta, large batches of real
+questions — up to 3000 at a time, in German and English, over every tool and all
+sixteen Länder — are sent to the production server and every answer is graded by
+a different model than the one that asked. The results, including everything that
+went wrong, are published in **[[Test rounds]]**.
 
 ## Can I use this commercially?
 
@@ -200,7 +256,7 @@ parsing English. The codes are in **[[Connecting your assistant]]**.
 
 ## Is my query logged?
 
-Here is what the repository's own documents support, and where they stop.
+Here is what the public documents support, and where they stop.
 
 **The bridge** (`npx viafrei`, this repository) — documented and verifiable, since
 the code is public and Apache-2.0: **no telemetry, no analytics, no usage counter,
@@ -209,18 +265,19 @@ credential; a `--header` you pass is relayed to the endpoint and never persisted
 logged. It also refuses to follow a redirect off the origin you pointed it at, so a
 header cannot be forwarded somewhere you did not choose.
 
-**The server** — it necessarily **receives** your question, because it has to in
-order to answer it, and the README says as much: the server sees the question and
-sees it fail; what it cannot see is that an answer was useless to you. That is the
-limit of what these documents state.
+**The server** necessarily **receives** your question, because it has to in order
+to answer it. What the service stores, for how long and why is stated in the
+privacy policy on the site, which is the binding text:
+[viafrei.de/datenschutz](https://viafrei.de/datenschutz) (German) and
+[viafrei.de/en/datenschutz](https://viafrei.de/en/datenschutz) (English). This page does not
+restate it, because a summary that drifted from the policy would be worse than a
+link.
 
-**What the server retains, for how long, and whether anything is written to a log
-is not documented in this repository**, and this page will not guess at it. If that
-matters for your deployment — and for some it will — **ask the maintainer**:
-smavrov@web.de, or open a
-[discussion](https://github.com/mavrovde/viafrei-mcp/discussions) on the
-repository. A privacy question deserves an answer from the person who can give a
-binding one, not an inference from a wiki page.
+If something matters for your deployment that the policy does not answer, **ask
+the maintainer**: smavrov@web.de, or open a
+[discussion](https://github.com/mavrovde/viafrei-mcp/discussions). A privacy
+question deserves an answer from the person who can give a binding one, not an
+inference from a wiki page.
 
 ## How do I report a problem?
 
@@ -268,5 +325,6 @@ is treated as a licence matter, not a bug.
 ## Anything else?
 
 - **[[Connecting your assistant]]** — every client and transport.
-- **[[Tools at a glance]]** — all 20 tools, 10 resources, 2 templates, 9 prompts.
+- **[[Tools at a glance]]** — all 22 tools, 10 resources, 2 templates, 9 prompts.
+- **[[Test rounds]]** — how well the answers hold up, measured.
 - **[[Roadmap]]** — what is intended next, without dates.
