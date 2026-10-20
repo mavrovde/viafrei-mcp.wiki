@@ -1,6 +1,7 @@
 ### ViaFrei
 
 - [[Home]]
+- [[A tour of viafrei.de]]
 - [[Connecting your assistant]]
 - [[Tools at a glance]]
 - [[Roadmap]]

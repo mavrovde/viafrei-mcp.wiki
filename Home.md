@@ -100,6 +100,7 @@ may do with what comes back.
 
 - **[[Connecting your assistant]]** — every client, every transport, and how to
   check it worked.
+- **[[A tour of viafrei.de]]** — the site in screenshots: every card explained, things to try.
 - **[[Tools at a glance]]** — all 22 tools with their parameters, plus the
   resources, templates and prompts.
 - **[[Roadmap]]** — what is intended next. No dates.
