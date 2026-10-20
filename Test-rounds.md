@@ -13,6 +13,20 @@ Before and during the beta we ask the **production** server large batches of rea
 | [[Test round 2026-10-11 v1.9.17]] | 1.9.17 | 2995 | 2995 new questions, generated at random over every tool and all 16 Länder; ten askers and graders in parallel, fuel left out | The same measures, plus who caused each defect: the server, the asker or the key |
 | [[Test round 2026-10-20 v2.2.14]] | 2.2.14 | 1000 | 1000 new questions over all 22 tools and random places; five askers, a different model grading each batch, fuel left out | The same measures, graded stricter: wording, plurals, coverage sentences and relative dates count |
 
+## Progress at a glance
+
+Under each round, the chart says which questions it asked. **1000 A** is the set first asked at 1.8.17 and asked again at 1.8.29, and **300 of A** is a part of it. **New** sets are harder by design. **Strict** means wording faults count too. A drop at a new or stricter set measures the harder test, not a worse server.
+
+![Correct and complete answers per round](images/rounds/rounds-correct.svg)
+
+![Major findings per 1000 questions per round](images/rounds/rounds-majors.svg)
+
+![Latency per call, median and p95, per round](images/rounds/rounds-latency.svg)
+
+![Right tool and credit line per round](images/rounds/rounds-routing.svg)
+
+What the four charts show together: serious faults fell from 200 per 1000 questions to 19, and the slowest answers became three times faster (p95 4.3 s → 1.4 s). Over the same rounds, routing and credit stayed near 99–100 %, while the catalogue grew to 22 tools.
+
 ## The trend
 
 The 1.8 rounds asked the same 1000 questions, and the 1.9.6 round asked 300 of them, graded the same way. The 1.9.13 round shares 260 questions with 1.9.6. Each bracket gives the earlier round's figure on the same questions:
