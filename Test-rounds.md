@@ -48,21 +48,21 @@ In 1.9.13 the arguments and language figures fell because the asking model left 
 
 2.2.14 asked 1000 more **new** questions and graded them stricter: a wrong plural, a German word in an English answer or a coverage sentence that contradicts its own list now makes an answer "not correct and complete". That is most of the drop to 82.8 %. The major findings fell from 94 server findings in 2995 questions to 19 in 1000. See [[Test round 2026-10-20 v2.2.14]].
 
-The two earlier rounds measured different things, so only some of their numbers line up:
+The two earliest rounds measured different things, so only these numbers line up across every round:
 
-| Measure | 0.1.1 | 1.7.0 | 1.8.17 | 1.8.29 | 1.9.6 | 1.9.13 |
-|---|---:|---:|---:|---:|---:|---:|
-| Right tool, picked blind from the catalogue | – | 99.9 % | 99.1 % | 99.6 % | 99.7 % | 99.0 % |
-| Credit line present | 94.0 % | 99.2 % | 99.9 % | 100 % | 100 % | 100 % |
-| Place names that came back "which one do you mean?" | 6.9 % | 4.9 % | – | – | – | – |
-| Server errors (5xx) or transport errors | 0 | 0 | 0 | 0 | 0 | 0 |
-| Latency per call, median | 149 ms | 332 ms | 394 ms | 455 ms | 529 ms | 447 ms |
+| Measure | 0.1.1 | 1.7.0 | 1.8.17 | 1.8.29 | 1.9.6 | 1.9.13 | 1.9.17 | 2.2.14 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Right tool, picked blind from the catalogue | – | 99.9 % | 99.1 % | 99.6 % | 99.7 % | 99.0 % | 98.9 % | 98.7 % |
+| Credit line present | 94.0 % | 99.2 % | 99.9 % | 100 % | 100 % | 100 % | 100 % | 99.9 % |
+| Place names that came back "which one do you mean?" | 6.9 % | 4.9 % | – | – | – | – | – | – |
+| Server errors (5xx) or transport errors | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Latency per call, median | 149 ms | 332 ms | 394 ms | 455 ms | 529 ms | 447 ms | 413 ms | 458 ms |
 
 Answers have become richer since 0.1.1 (coordinates, the Land, ids for the next question, labelled provider text), and the median latency has grown with them. It is still under half a second.
 
 ## How to read these pages
 
-- **Production, from outside.** Every round asked the public endpoint `https://mcp.viafrei.de/mcp` over the internet, from one machine: the 1.7.0 round in the afternoon, the 1.9.6 round on a weekday morning, the 1.9.13 round on a Sunday morning, the others in the evening or at night.
+- **Production, from outside.** Every round asked the public endpoint `https://mcp.viafrei.de/mcp` over the internet, from one machine: the 1.7.0 round in the afternoon, the 1.9.6 round on a weekday morning, the 1.9.13 round on a Sunday morning, the 2.2.14 round on a Tuesday morning, the others in the evening or at night.
 - **Blind.** In the last four rounds the assistant choosing the tool saw only the question and the public tool catalogue, never the answer key.
 - **Graded by assistants.** The 1.8.x and 1.9.6 rounds were graded by the askers themselves against a written key; from 1.9.13 on, a different model grades. The askers also counted their own mistakes, so a few findings are about the asking, not the server.
 - **Text only.** The graders read the answer text. A detail that exists only in the structured result does not count.
