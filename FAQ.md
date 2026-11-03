@@ -325,6 +325,6 @@ is treated as a licence matter, not a bug.
 ## Anything else?
 
 - **[[Connecting your assistant]]** — every client and transport.
-- **[[Tools at a glance]]** — all 22 tools, 10 resources, 2 templates, 9 prompts.
+- **[[Tools at a glance]]** — every tool, resource, template and prompt.
 - **[[Test rounds]]** — how well the answers hold up, measured.
 - **[[Roadmap]]** — what is intended next, without dates.

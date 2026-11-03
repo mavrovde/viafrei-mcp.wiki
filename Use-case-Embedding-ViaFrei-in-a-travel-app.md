@@ -112,8 +112,8 @@ cannot resolve that station" versus "no facilities reported". Those mean
 different things for a retry. Pass the sentence on rather than replacing it
 with "something went wrong".
 
-**Read-only hints.** Eighteen tools are annotated `readOnlyHint` and
-`idempotentHint`, so your client can run them without a confirmation step. The
+**Read-only hints.** Every tool except the two watch tools is annotated
+`readOnlyHint` and `idempotentHint`, so your client can run them without a confirmation step. The
 two watch tools are not, because they change what the server will report later.
 
 ## What your UI must show

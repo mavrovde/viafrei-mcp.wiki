@@ -183,8 +183,8 @@ about which data a question touches.
 - **Region, not line.** `check_transit_disruption` answers for a region. "Is
   the S8 on time?" cannot be answered: there is no per-line realtime. Don't let
   your bot pretend otherwise.
-- **The two watch tools are not read-only.** Eighteen tools carry
-  `readOnlyHint`. `watch_situation` and `stop_watch` do not, because they change
+- **The two watch tools are not read-only.** Every other tool carries
+  `readOnlyHint`; `watch_situation` and `stop_watch` do not, because they change
   what the server will tell you later. A client may ask for confirmation.
 - **Fair use.** No published request quota, so be a good citizen: serialise
   calls, do not fan out, do not load-test the endpoint. For a bot with many
