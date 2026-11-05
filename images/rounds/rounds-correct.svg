@@ -1,50 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="Helvetica, Arial, sans-serif">
 <rect width="760" height="350" fill="#ffffff"/>
 <text x="64" y="22" font-size="16" font-weight="700" fill="#1f2933">Correct and complete answers</text>
-<text x="64" y="40" font-size="12" fill="#5f6b76">Share of server answers graded correct and complete. 2.2.14 and 2.3.12 were graded stricter (wording counts).</text>
-<line x1="64" x2="736" y1="286.0" y2="286.0" stroke="#d9dee3"/>
-<text x="56" y="290.0" font-size="11" text-anchor="end" fill="#5f6b76">70 %</text>
-<line x1="64" x2="736" y1="250.3" y2="250.3" stroke="#d9dee3"/>
-<text x="56" y="254.3" font-size="11" text-anchor="end" fill="#5f6b76">75 %</text>
-<line x1="64" x2="736" y1="214.7" y2="214.7" stroke="#d9dee3"/>
-<text x="56" y="218.7" font-size="11" text-anchor="end" fill="#5f6b76">80 %</text>
-<line x1="64" x2="736" y1="179.0" y2="179.0" stroke="#d9dee3"/>
-<text x="56" y="183.0" font-size="11" text-anchor="end" fill="#5f6b76">85 %</text>
-<line x1="64" x2="736" y1="143.3" y2="143.3" stroke="#d9dee3"/>
-<text x="56" y="147.3" font-size="11" text-anchor="end" fill="#5f6b76">90 %</text>
-<line x1="64" x2="736" y1="107.7" y2="107.7" stroke="#d9dee3"/>
-<text x="56" y="111.7" font-size="11" text-anchor="end" fill="#5f6b76">95 %</text>
+<text x="64" y="40" font-size="12" fill="#5f6b76">Share of server answers graded correct and complete. From 2.2.14 on graded stricter (wording counts); 2.5.14 strictest.</text>
+<line x1="64" x2="736" y1="290.0" y2="290.0" stroke="#d9dee3"/>
+<text x="56" y="294.0" font-size="11" text-anchor="end" fill="#5f6b76">50 %</text>
+<line x1="64" x2="736" y1="246.4" y2="246.4" stroke="#d9dee3"/>
+<text x="56" y="250.4" font-size="11" text-anchor="end" fill="#5f6b76">60 %</text>
+<line x1="64" x2="736" y1="202.8" y2="202.8" stroke="#d9dee3"/>
+<text x="56" y="206.8" font-size="11" text-anchor="end" fill="#5f6b76">70 %</text>
+<line x1="64" x2="736" y1="159.2" y2="159.2" stroke="#d9dee3"/>
+<text x="56" y="163.2" font-size="11" text-anchor="end" fill="#5f6b76">80 %</text>
+<line x1="64" x2="736" y1="115.6" y2="115.6" stroke="#d9dee3"/>
+<text x="56" y="119.6" font-size="11" text-anchor="end" fill="#5f6b76">90 %</text>
 <line x1="64" x2="736" y1="72.0" y2="72.0" stroke="#d9dee3"/>
 <text x="56" y="76.0" font-size="11" text-anchor="end" fill="#5f6b76">100 %</text>
-<text x="112.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.17</text>
-<text x="112.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A</text>
-<text x="208.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.29</text>
-<text x="208.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A again</text>
-<text x="304.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.6</text>
-<text x="304.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
-<text x="400.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.13</text>
-<text x="400.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
-<text x="496.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.17</text>
-<text x="496.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">2995 new</text>
-<text x="592.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.2.14</text>
-<text x="592.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 new, strict</text>
-<text x="688.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.3.12</text>
-<text x="688.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 new, smaller asker</text>
-<polyline fill="none" stroke="#2f9e44" stroke-width="2.5" points="112.0,258.2 208.0,131.9 304.0,99.8 400.0,74.9 496.0,109.1 592.0,194.7 688.0,114.1"/>
-<circle cx="112.0" cy="258.2" r="4.5" fill="#2f9e44"/>
-<text x="112.0" y="248.2" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">73.9 %</text>
-<circle cx="208.0" cy="131.9" r="4.5" fill="#2f9e44"/>
-<text x="208.0" y="121.9" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">91.6 %</text>
-<circle cx="304.0" cy="99.8" r="4.5" fill="#2f9e44"/>
-<text x="304.0" y="89.8" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">96.1 %</text>
-<circle cx="400.0" cy="74.9" r="4.5" fill="#2f9e44"/>
-<text x="400.0" y="64.9" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">99.6 %</text>
-<circle cx="496.0" cy="109.1" r="4.5" fill="#2f9e44"/>
-<text x="496.0" y="99.1" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">94.8 %</text>
-<circle cx="592.0" cy="194.7" r="4.5" fill="#2f9e44"/>
-<text x="592.0" y="184.7" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">82.8 %</text>
-<circle cx="688.0" cy="114.1" r="4.5" fill="#2f9e44"/>
-<text x="688.0" y="104.1" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">94.1 %</text>
+<text x="106.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.17</text>
+<text x="106.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A</text>
+<text x="190.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.29</text>
+<text x="190.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A again</text>
+<text x="274.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.6</text>
+<text x="274.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
+<text x="358.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.13</text>
+<text x="358.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
+<text x="442.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.17</text>
+<text x="442.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">2995 new</text>
+<text x="526.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.2.14</text>
+<text x="526.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strict</text>
+<text x="610.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.3.12</text>
+<text x="610.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">smaller asker</text>
+<text x="694.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.5.14</text>
+<text x="694.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strictest</text>
+<polyline fill="none" stroke="#2f9e44" stroke-width="2.5" points="106.0,185.8 190.0,108.6 274.0,89.0 358.0,73.7 442.0,94.7 526.0,147.0 610.0,97.7"/>
+<circle cx="106.0" cy="185.8" r="4.5" fill="#2f9e44"/>
+<text x="106.0" y="175.8" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">73.9 %</text>
+<circle cx="190.0" cy="108.6" r="4.5" fill="#2f9e44"/>
+<text x="190.0" y="98.6" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">91.6 %</text>
+<circle cx="274.0" cy="89.0" r="4.5" fill="#2f9e44"/>
+<text x="274.0" y="79.0" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">96.1 %</text>
+<circle cx="358.0" cy="73.7" r="4.5" fill="#2f9e44"/>
+<text x="358.0" y="63.7" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">99.6 %</text>
+<circle cx="442.0" cy="94.7" r="4.5" fill="#2f9e44"/>
+<text x="442.0" y="84.7" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">94.8 %</text>
+<circle cx="526.0" cy="147.0" r="4.5" fill="#2f9e44"/>
+<text x="526.0" y="137.0" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">82.8 %</text>
+<circle cx="610.0" cy="97.7" r="4.5" fill="#2f9e44"/>
+<text x="610.0" y="87.7" font-size="11" text-anchor="middle" fill="#2f9e44" font-weight="600">94.1 %</text>
+<polyline fill="none" stroke="#2f9e44" stroke-width="2.5" points="610.0,97.7 694.0,280.8"/>
+<circle cx="610.0" cy="97.7" r="4.5" fill="#2f9e44"/>
+<circle cx="694.0" cy="280.8" r="4.5" fill="#2f9e44"/>
+<text x="682.0" y="284.8" font-size="11" text-anchor="end" fill="#2f9e44" font-weight="600">52.1 %</text>
+<polyline fill="none" stroke="#8ab17d" stroke-width="2.5" points="694.0,156.1"/>
+<circle cx="694.0" cy="156.1" r="4.5" fill="#8ab17d"/>
+<text x="694.0" y="146.1" font-size="11" text-anchor="middle" fill="#8ab17d" font-weight="600">80.7 % no major</text>
 <rect x="616" y="10" width="12" height="12" fill="#2f9e44"/>
 <text x="634" y="20" font-size="12" fill="#1f2933">Correct and complete</text>
+<rect x="436" y="10" width="12" height="12" fill="#8ab17d"/>
+<text x="454" y="20" font-size="12" fill="#1f2933">No major server finding</text>
 </svg>
