@@ -66,6 +66,25 @@ The two earliest rounds measured different things, so only these numbers line up
 
 Answers have become richer since 0.1.1 (coordinates, the Land, ids for the next question, labelled provider text), and the median latency has grown with them. It is still under half a second.
 
+## Spot check: 2026-11-06, v2.5.16
+
+Not a round — ten questions, asked and judged directly over MCP against the public endpoint, no separate asker or grader model, to see whether the main 2.5.14 causes were still there two point releases later. Too small to add to the charts or the trend tables above.
+
+| # | Question | Tool | Verdict |
+|---|---|---|---|
+| 1 | *(de)* Ist die A8 zwischen München und Salzburg frei oder gibt es Stau? | check_autobahn_traffic | Correct and complete |
+| 2 | *(en)* What weather warnings are in effect for Dresden right now? | check_weather_warnings | Correct and complete |
+| 3 | *(de)* Wann fährt der nächste ICE vom Kölner Hauptbahnhof ab? | get_train_departures | Correct and complete — no ICE in the next-60-min board shown, but none was due; a later board would have one |
+| 4 | *(en)* Find parking near Nuremberg Castle | find_parking | Correct and complete |
+| 5 | *(de)* Gibt es Blitzer in Freiburg? | find_speed_cameras | **Major** — "none" names only the place gazetteer, no enforcement register |
+| 6 | *(en)* Are there any roadworks planned on the A4 this month? | find_roadworks_ahead | Correct and complete |
+| 7 | *(de)* Wo finde ich eine Ladestation in Leipzig, die gerade frei ist? | find_charging_station | Correct and complete |
+| 8 | *(en)* Is the B27 near Tübingen open right now? | check_road_status | **Major** — of 6 items returned, 4 sit 30–100 km away (Bietigheim-Bissingen, two in Stuttgart, one near Mosbach); only 1 is actually near Tübingen |
+| 9 | *(de)* Was gibt es am Bahnhof Essen Hauptbahnhof? | describe_station | Correct and complete |
+| 10 | *(en)* What's around the Cologne Cathedral? | find_nearby | Correct and complete |
+
+8 of 10 correct and complete; the 2 majors are the same two causes named in [[Test round 2026-11-05 v2.5.14]] — a "none" that names no source, and a road answer that is not filtered to the named place — so at v2.5.16 neither has yet been fixed. All 10 calls answered HTTP 200, no transport errors, no HTTP 429 (one asker at a time). Median latency 1.9 s, slowest 9.1 s (parking near Nuremberg).
+
 ## How to read these pages
 
 - **Production, from outside.** Every round asked the public endpoint `https://mcp.viafrei.de/mcp` over the internet, from one machine: the 1.7.0 round in the afternoon, the 1.9.6 round on a weekday morning, the 1.9.13 round on a Sunday morning, the 2.2.14 round on a Tuesday morning, the 2.3.12 round on a Thursday morning, the 2.5.14 round on a Thursday evening, the others in the evening or at night.
