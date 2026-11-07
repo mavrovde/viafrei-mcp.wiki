@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="Helvetica, Arial, sans-serif">
 <rect width="760" height="350" fill="#ffffff"/>
 <text x="64" y="22" font-size="16" font-weight="700" fill="#1f2933">Latency per call</text>
-<text x="64" y="40" font-size="12" fill="#5f6b76">Median and 95th percentile, milliseconds, production asked over the internet. 2.5.14: ten askers at once.</text>
+<text x="64" y="40" font-size="12" fill="#5f6b76">Median and 95th percentile, milliseconds, production asked over the internet. 2.5.14: ten askers at once. 2.5.17: back to one asker.</text>
 <line x1="64" x2="736" y1="290.0" y2="290.0" stroke="#d9dee3"/>
 <text x="56" y="294.0" font-size="11" text-anchor="end" fill="#5f6b76">0</text>
 <line x1="64" x2="736" y1="235.5" y2="235.5" stroke="#d9dee3"/>
@@ -12,56 +12,61 @@
 <text x="56" y="130.5" font-size="11" text-anchor="end" fill="#5f6b76">3,000</text>
 <line x1="64" x2="736" y1="72.0" y2="72.0" stroke="#d9dee3"/>
 <text x="56" y="76.0" font-size="11" text-anchor="end" fill="#5f6b76">4,000</text>
-<text x="97.6" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">0.1.1</text>
-<text x="97.6" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">by hand</text>
-<text x="164.8" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.7.0</text>
-<text x="164.8" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">3000</text>
-<text x="232.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.17</text>
-<text x="232.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A</text>
-<text x="299.2" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.29</text>
-<text x="299.2" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A again</text>
-<text x="366.4" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.6</text>
-<text x="366.4" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
-<text x="433.6" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.13</text>
-<text x="433.6" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
-<text x="500.8" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.17</text>
-<text x="500.8" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">2995 new</text>
-<text x="568.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.2.14</text>
-<text x="568.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strict</text>
-<text x="635.2" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.3.12</text>
-<text x="635.2" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">smaller asker</text>
-<text x="702.4" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.5.14</text>
-<text x="702.4" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strictest</text>
-<polyline fill="none" stroke="#d9730d" stroke-width="2.5" points="232.0,56.5 299.2,112.6 366.4,95.4 433.6,154.5 500.8,193.4 568.0,212.4 635.2,199.3 702.4,93.7"/>
-<circle cx="232.0" cy="56.5" r="4.5" fill="#d9730d"/>
-<text x="232.0" y="46.5" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">4,285</text>
-<circle cx="299.2" cy="112.6" r="4.5" fill="#d9730d"/>
-<text x="299.2" y="102.6" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">3,255</text>
-<circle cx="366.4" cy="95.4" r="4.5" fill="#d9730d"/>
-<text x="366.4" y="85.4" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">3,571</text>
-<circle cx="433.6" cy="154.5" r="4.5" fill="#d9730d"/>
-<text x="433.6" y="144.5" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">2,487</text>
-<circle cx="500.8" cy="193.4" r="4.5" fill="#d9730d"/>
-<text x="500.8" y="183.4" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">1,772</text>
-<circle cx="568.0" cy="212.4" r="4.5" fill="#d9730d"/>
-<text x="568.0" y="202.4" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">1,423</text>
-<circle cx="635.2" cy="199.3" r="4.5" fill="#d9730d"/>
-<text x="635.2" y="189.3" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">1,665</text>
-<circle cx="702.4" cy="93.7" r="4.5" fill="#d9730d"/>
-<text x="702.4" y="83.7" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">3,601</text>
+<text x="94.5" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">0.1.1</text>
+<text x="94.5" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">by hand</text>
+<text x="155.6" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.7.0</text>
+<text x="155.6" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">3000</text>
+<text x="216.7" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.17</text>
+<text x="216.7" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A</text>
+<text x="277.8" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.29</text>
+<text x="277.8" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A again</text>
+<text x="338.9" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.6</text>
+<text x="338.9" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
+<text x="400.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.13</text>
+<text x="400.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
+<text x="461.1" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.17</text>
+<text x="461.1" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">2995 new</text>
+<text x="522.2" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.2.14</text>
+<text x="522.2" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strict</text>
+<text x="583.3" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.3.12</text>
+<text x="583.3" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">smaller asker</text>
+<text x="644.4" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.5.14</text>
+<text x="644.4" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">10 askers</text>
+<text x="705.5" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.5.17</text>
+<text x="705.5" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1 asker</text>
+<polyline fill="none" stroke="#d9730d" stroke-width="2.5" points="216.7,56.5 277.8,112.6 338.9,95.4 400.0,154.5 461.1,193.4 522.2,212.4 583.3,199.3 644.4,93.7 705.5,130.5"/>
+<circle cx="216.7" cy="56.5" r="4.5" fill="#d9730d"/>
+<text x="216.7" y="46.5" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">4,285</text>
+<circle cx="277.8" cy="112.6" r="4.5" fill="#d9730d"/>
+<text x="277.8" y="102.6" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">3,255</text>
+<circle cx="338.9" cy="95.4" r="4.5" fill="#d9730d"/>
+<text x="338.9" y="85.4" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">3,571</text>
+<circle cx="400.0" cy="154.5" r="4.5" fill="#d9730d"/>
+<text x="400.0" y="144.5" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">2,487</text>
+<circle cx="461.1" cy="193.4" r="4.5" fill="#d9730d"/>
+<text x="461.1" y="183.4" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">1,772</text>
+<circle cx="522.2" cy="212.4" r="4.5" fill="#d9730d"/>
+<text x="522.2" y="202.4" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">1,423</text>
+<circle cx="583.3" cy="199.3" r="4.5" fill="#d9730d"/>
+<text x="583.3" y="189.3" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">1,665</text>
+<circle cx="644.4" cy="93.7" r="4.5" fill="#d9730d"/>
+<text x="644.4" y="83.7" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">3,601</text>
+<circle cx="705.5" cy="130.5" r="4.5" fill="#d9730d"/>
+<text x="705.5" y="120.5" font-size="11" text-anchor="middle" fill="#d9730d" font-weight="600">2,927</text>
 <rect x="616" y="10" width="12" height="12" fill="#d9730d"/>
 <text x="634" y="20" font-size="12" fill="#1f2933">p95</text>
-<polyline fill="none" stroke="#1f6feb" stroke-width="2.5" points="97.6,281.9 164.8,271.9 232.0,268.5 299.2,265.2 366.4,261.2 433.6,265.6 500.8,267.5 568.0,265.0 635.2,259.2 702.4,239.3"/>
-<circle cx="97.6" cy="281.9" r="4.5" fill="#1f6feb"/>
-<circle cx="164.8" cy="271.9" r="4.5" fill="#1f6feb"/>
-<circle cx="232.0" cy="268.5" r="4.5" fill="#1f6feb"/>
-<circle cx="299.2" cy="265.2" r="4.5" fill="#1f6feb"/>
-<circle cx="366.4" cy="261.2" r="4.5" fill="#1f6feb"/>
-<circle cx="433.6" cy="265.6" r="4.5" fill="#1f6feb"/>
-<circle cx="500.8" cy="267.5" r="4.5" fill="#1f6feb"/>
-<circle cx="568.0" cy="265.0" r="4.5" fill="#1f6feb"/>
-<circle cx="635.2" cy="259.2" r="4.5" fill="#1f6feb"/>
-<circle cx="702.4" cy="239.3" r="4.5" fill="#1f6feb"/>
+<polyline fill="none" stroke="#1f6feb" stroke-width="2.5" points="94.5,281.9 155.6,271.9 216.7,268.5 277.8,265.2 338.9,261.2 400.0,265.6 461.1,267.5 522.2,265.0 583.3,259.2 644.4,239.3 705.5,243.8"/>
+<circle cx="94.5" cy="281.9" r="4.5" fill="#1f6feb"/>
+<circle cx="155.6" cy="271.9" r="4.5" fill="#1f6feb"/>
+<circle cx="216.7" cy="268.5" r="4.5" fill="#1f6feb"/>
+<circle cx="277.8" cy="265.2" r="4.5" fill="#1f6feb"/>
+<circle cx="338.9" cy="261.2" r="4.5" fill="#1f6feb"/>
+<circle cx="400.0" cy="265.6" r="4.5" fill="#1f6feb"/>
+<circle cx="461.1" cy="267.5" r="4.5" fill="#1f6feb"/>
+<circle cx="522.2" cy="265.0" r="4.5" fill="#1f6feb"/>
+<circle cx="583.3" cy="259.2" r="4.5" fill="#1f6feb"/>
+<circle cx="644.4" cy="239.3" r="4.5" fill="#1f6feb"/>
+<circle cx="705.5" cy="243.8" r="4.5" fill="#1f6feb"/>
 <rect x="526" y="10" width="12" height="12" fill="#1f6feb"/>
 <text x="544" y="20" font-size="12" fill="#1f2933">Median</text>
 </svg>

@@ -32,6 +32,7 @@
 ### Quality
 
 - [[Test rounds]]
+- [[Test round 2026-11-06 v2.5.17]]
 - [[Test round 2026-11-05 v2.5.14]]
 - [[Test round 2026-10-22 v2.3.12]]
 - [[Test round 2026-10-20 v2.2.14]]

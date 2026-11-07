@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="Helvetica, Arial, sans-serif">
 <rect width="760" height="350" fill="#ffffff"/>
 <text x="64" y="22" font-size="16" font-weight="700" fill="#1f2933">Major findings per 1000 questions</text>
-<text x="64" y="40" font-size="12" fill="#5f6b76">Lower is better. Dark: caused by the server; light: by the asking assistant (split from 1.9.17 on).</text>
+<text x="64" y="40" font-size="12" fill="#5f6b76">Lower is better. Dark: caused by the server; light: by the asking assistant (split from 1.9.17 on). 2.5.17 asked 100 questions; its bars are scaled ×10 for this per-1000 chart.</text>
 <line x1="64" x2="736" y1="290.0" y2="290.0" stroke="#d9dee3"/>
 <text x="56" y="294.0" font-size="11" text-anchor="end" fill="#5f6b76">0</text>
 <line x1="64" x2="736" y1="235.5" y2="235.5" stroke="#d9dee3"/>
@@ -12,42 +12,48 @@
 <text x="56" y="130.5" font-size="11" text-anchor="end" fill="#5f6b76">300</text>
 <line x1="64" x2="736" y1="72.0" y2="72.0" stroke="#d9dee3"/>
 <text x="56" y="76.0" font-size="11" text-anchor="end" fill="#5f6b76">400</text>
-<text x="106.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.17</text>
-<text x="106.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A</text>
-<text x="190.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.29</text>
-<text x="190.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A again</text>
-<text x="274.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.6</text>
-<text x="274.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
-<text x="358.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.13</text>
-<text x="358.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
-<text x="442.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.17</text>
-<text x="442.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">2995 new</text>
-<text x="526.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.2.14</text>
-<text x="526.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strict</text>
-<text x="610.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.3.12</text>
-<text x="610.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">smaller asker</text>
-<text x="694.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.5.14</text>
-<text x="694.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strictest</text>
-<rect x="82.0" y="181.0" width="48.0" height="109.0" fill="#d9730d" rx="3"/>
-<text x="106.0" y="175.0" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">200</text>
-<rect x="166.0" y="251.3" width="48.0" height="38.7" fill="#d9730d" rx="3"/>
-<text x="190.0" y="245.3" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">71</text>
-<rect x="250.0" y="268.2" width="48.0" height="21.8" fill="#d9730d" rx="3"/>
-<text x="274.0" y="262.2" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">40</text>
-<rect x="334.0" y="266.6" width="48.0" height="23.4" fill="#d9730d" rx="3"/>
-<text x="358.0" y="260.6" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">43</text>
-<rect x="418.0" y="263.8" width="48.0" height="26.2" fill="#d9730d" rx="3"/>
-<rect x="418.0" y="273.1" width="48.0" height="16.9" fill="#8a3c00" rx="3"/>
-<text x="442.0" y="287.1" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="700">31</text>
-<text x="442.0" y="257.8" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">48</text>
-<rect x="502.0" y="279.6" width="48.0" height="10.4" fill="#d9730d" rx="3"/>
-<rect x="502.0" y="279.6" width="48.0" height="10.4" fill="#8a3c00" rx="3"/>
-<text x="526.0" y="273.6" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">19</text>
-<rect x="586.0" y="251.8" width="48.0" height="38.2" fill="#d9730d" rx="3"/>
-<rect x="586.0" y="282.9" width="48.0" height="7.1" fill="#8a3c00" rx="3"/>
-<text x="610.0" y="245.8" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">70</text>
-<rect x="670.0" y="88.9" width="48.0" height="201.1" fill="#d9730d" rx="3"/>
-<rect x="670.0" y="183.7" width="48.0" height="106.3" fill="#8a3c00" rx="3"/>
-<text x="694.0" y="197.7" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="700">195</text>
-<text x="694.0" y="82.9" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">369</text>
+<text x="101.3" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.17</text>
+<text x="101.3" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A</text>
+<text x="176.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.29</text>
+<text x="176.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A again</text>
+<text x="250.7" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.6</text>
+<text x="250.7" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
+<text x="325.3" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.13</text>
+<text x="325.3" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
+<text x="400.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.17</text>
+<text x="400.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">2995 new</text>
+<text x="474.7" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.2.14</text>
+<text x="474.7" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strict</text>
+<text x="549.3" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.3.12</text>
+<text x="549.3" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">smaller asker</text>
+<text x="624.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.5.14</text>
+<text x="624.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">10 askers</text>
+<text x="698.7" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.5.17</text>
+<text x="698.7" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1 asker</text>
+<rect x="77.3" y="181.0" width="48.0" height="109.0" fill="#d9730d" rx="3"/>
+<text x="101.3" y="175.0" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">200</text>
+<rect x="152.0" y="251.3" width="48.0" height="38.7" fill="#d9730d" rx="3"/>
+<text x="176.0" y="245.3" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">71</text>
+<rect x="226.7" y="268.2" width="48.0" height="21.8" fill="#d9730d" rx="3"/>
+<text x="250.7" y="262.2" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">40</text>
+<rect x="301.3" y="266.6" width="48.0" height="23.4" fill="#d9730d" rx="3"/>
+<text x="325.3" y="260.6" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">43</text>
+<rect x="376.0" y="263.8" width="48.0" height="26.2" fill="#d9730d" rx="3"/>
+<rect x="376.0" y="273.1" width="48.0" height="16.9" fill="#8a3c00" rx="3"/>
+<text x="400.0" y="287.1" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="700">31</text>
+<text x="400.0" y="257.8" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">48</text>
+<rect x="450.7" y="279.6" width="48.0" height="10.4" fill="#d9730d" rx="3"/>
+<rect x="450.7" y="279.6" width="48.0" height="10.4" fill="#8a3c00" rx="3"/>
+<text x="474.7" y="273.6" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">19</text>
+<rect x="525.3" y="251.8" width="48.0" height="38.2" fill="#d9730d" rx="3"/>
+<rect x="525.3" y="282.9" width="48.0" height="7.1" fill="#8a3c00" rx="3"/>
+<text x="549.3" y="245.8" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">70</text>
+<rect x="600.0" y="88.9" width="48.0" height="201.1" fill="#d9730d" rx="3"/>
+<rect x="600.0" y="183.7" width="48.0" height="106.3" fill="#8a3c00" rx="3"/>
+<text x="624.0" y="197.7" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="700">195</text>
+<text x="624.0" y="82.9" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">369</text>
+<rect x="674.7" y="235.5" width="48.0" height="54.5" fill="#d9730d" rx="3"/>
+<rect x="674.7" y="251.8" width="48.0" height="38.2" fill="#8a3c00" rx="3"/>
+<text x="698.7" y="265.9" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="700">7</text>
+<text x="698.7" y="229.5" font-size="12" text-anchor="middle" fill="#d9730d" font-weight="700">10</text>
 </svg>

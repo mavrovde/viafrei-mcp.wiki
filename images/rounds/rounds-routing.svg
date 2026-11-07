@@ -3,55 +3,59 @@
 <text x="64" y="22" font-size="16" font-weight="700" fill="#1f2933">Right tool and credit line</text>
 <text x="64" y="40" font-size="12" fill="#5f6b76">Tool picked blind from the catalogue; credit line on every answer with data.</text>
 <line x1="64" x2="736" y1="290.0" y2="290.0" stroke="#d9dee3"/>
-<text x="56" y="294.0" font-size="11" text-anchor="end" fill="#5f6b76">98 %</text>
+<text x="56" y="294.0" font-size="11" text-anchor="end" fill="#5f6b76">96 %</text>
 <line x1="64" x2="736" y1="235.5" y2="235.5" stroke="#d9dee3"/>
-<text x="56" y="239.5" font-size="11" text-anchor="end" fill="#5f6b76">98.5 %</text>
+<text x="56" y="239.5" font-size="11" text-anchor="end" fill="#5f6b76">97 %</text>
 <line x1="64" x2="736" y1="181.0" y2="181.0" stroke="#d9dee3"/>
-<text x="56" y="185.0" font-size="11" text-anchor="end" fill="#5f6b76">99 %</text>
+<text x="56" y="185.0" font-size="11" text-anchor="end" fill="#5f6b76">98 %</text>
 <line x1="64" x2="736" y1="126.5" y2="126.5" stroke="#d9dee3"/>
-<text x="56" y="130.5" font-size="11" text-anchor="end" fill="#5f6b76">99.5 %</text>
+<text x="56" y="130.5" font-size="11" text-anchor="end" fill="#5f6b76">99 %</text>
 <line x1="64" x2="736" y1="72.0" y2="72.0" stroke="#d9dee3"/>
 <text x="56" y="76.0" font-size="11" text-anchor="end" fill="#5f6b76">100 %</text>
-<text x="101.3" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.7.0</text>
-<text x="101.3" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">3000</text>
-<text x="176.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.17</text>
-<text x="176.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A</text>
-<text x="250.7" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.29</text>
-<text x="250.7" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A again</text>
-<text x="325.3" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.6</text>
-<text x="325.3" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
-<text x="400.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.13</text>
-<text x="400.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
-<text x="474.7" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.17</text>
-<text x="474.7" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">2995 new</text>
-<text x="549.3" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.2.14</text>
-<text x="549.3" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strict</text>
-<text x="624.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.3.12</text>
-<text x="624.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">smaller asker</text>
-<text x="698.7" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.5.14</text>
-<text x="698.7" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strictest</text>
-<polyline fill="none" stroke="#1f6feb" stroke-width="2.5" points="101.3,82.9 176.0,170.1 250.7,115.6 325.3,104.7 400.0,181.0 474.7,191.9 549.3,213.7 624.0,224.6 698.7,181.0"/>
-<circle cx="101.3" cy="82.9" r="4.5" fill="#1f6feb"/>
-<circle cx="176.0" cy="170.1" r="4.5" fill="#1f6feb"/>
-<circle cx="250.7" cy="115.6" r="4.5" fill="#1f6feb"/>
-<circle cx="325.3" cy="104.7" r="4.5" fill="#1f6feb"/>
-<circle cx="400.0" cy="181.0" r="4.5" fill="#1f6feb"/>
-<circle cx="474.7" cy="191.9" r="4.5" fill="#1f6feb"/>
-<circle cx="549.3" cy="213.7" r="4.5" fill="#1f6feb"/>
-<circle cx="624.0" cy="224.6" r="4.5" fill="#1f6feb"/>
-<circle cx="698.7" cy="181.0" r="4.5" fill="#1f6feb"/>
+<text x="97.6" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.7.0</text>
+<text x="97.6" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">3000</text>
+<text x="164.8" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.17</text>
+<text x="164.8" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A</text>
+<text x="232.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.8.29</text>
+<text x="232.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1000 A again</text>
+<text x="299.2" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.6</text>
+<text x="299.2" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
+<text x="366.4" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.13</text>
+<text x="366.4" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">300 of A</text>
+<text x="433.6" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">1.9.17</text>
+<text x="433.6" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">2995 new</text>
+<text x="500.8" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.2.14</text>
+<text x="500.8" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">new, strict</text>
+<text x="568.0" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.3.12</text>
+<text x="568.0" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">smaller asker</text>
+<text x="635.2" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.5.14</text>
+<text x="635.2" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">10 askers</text>
+<text x="702.4" y="304" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="600">2.5.17</text>
+<text x="702.4" y="319" font-size="10" text-anchor="middle" fill="#5f6b76">1 asker</text>
+<polyline fill="none" stroke="#1f6feb" stroke-width="2.5" points="97.6,77.4 164.8,121.1 232.0,93.8 299.2,88.3 366.4,126.5 433.6,131.9 500.8,142.8 568.0,148.3 635.2,126.5 702.4,72.0"/>
+<circle cx="97.6" cy="77.4" r="4.5" fill="#1f6feb"/>
+<circle cx="164.8" cy="121.1" r="4.5" fill="#1f6feb"/>
+<circle cx="232.0" cy="93.8" r="4.5" fill="#1f6feb"/>
+<circle cx="299.2" cy="88.3" r="4.5" fill="#1f6feb"/>
+<circle cx="366.4" cy="126.5" r="4.5" fill="#1f6feb"/>
+<circle cx="433.6" cy="131.9" r="4.5" fill="#1f6feb"/>
+<circle cx="500.8" cy="142.8" r="4.5" fill="#1f6feb"/>
+<circle cx="568.0" cy="148.3" r="4.5" fill="#1f6feb"/>
+<circle cx="635.2" cy="126.5" r="4.5" fill="#1f6feb"/>
+<circle cx="702.4" cy="72.0" r="4.5" fill="#1f6feb"/>
 <rect x="616" y="10" width="12" height="12" fill="#1f6feb"/>
 <text x="634" y="20" font-size="12" fill="#1f2933">Right tool</text>
-<polyline fill="none" stroke="#2f9e44" stroke-width="2.5" points="101.3,159.2 176.0,82.9 250.7,72.0 325.3,72.0 400.0,72.0 474.7,72.0 549.3,82.9 624.0,93.8 698.7,126.5"/>
-<circle cx="101.3" cy="159.2" r="4.5" fill="#2f9e44"/>
-<circle cx="176.0" cy="82.9" r="4.5" fill="#2f9e44"/>
-<circle cx="250.7" cy="72.0" r="4.5" fill="#2f9e44"/>
-<circle cx="325.3" cy="72.0" r="4.5" fill="#2f9e44"/>
-<circle cx="400.0" cy="72.0" r="4.5" fill="#2f9e44"/>
-<circle cx="474.7" cy="72.0" r="4.5" fill="#2f9e44"/>
-<circle cx="549.3" cy="82.9" r="4.5" fill="#2f9e44"/>
-<circle cx="624.0" cy="93.8" r="4.5" fill="#2f9e44"/>
-<circle cx="698.7" cy="126.5" r="4.5" fill="#2f9e44"/>
+<polyline fill="none" stroke="#2f9e44" stroke-width="2.5" points="97.6,115.6 164.8,77.4 232.0,72.0 299.2,72.0 366.4,72.0 433.6,72.0 500.8,77.4 568.0,82.9 635.2,99.2 702.4,251.8"/>
+<circle cx="97.6" cy="115.6" r="4.5" fill="#2f9e44"/>
+<circle cx="164.8" cy="77.4" r="4.5" fill="#2f9e44"/>
+<circle cx="232.0" cy="72.0" r="4.5" fill="#2f9e44"/>
+<circle cx="299.2" cy="72.0" r="4.5" fill="#2f9e44"/>
+<circle cx="366.4" cy="72.0" r="4.5" fill="#2f9e44"/>
+<circle cx="433.6" cy="72.0" r="4.5" fill="#2f9e44"/>
+<circle cx="500.8" cy="77.4" r="4.5" fill="#2f9e44"/>
+<circle cx="568.0" cy="82.9" r="4.5" fill="#2f9e44"/>
+<circle cx="635.2" cy="99.2" r="4.5" fill="#2f9e44"/>
+<circle cx="702.4" cy="251.8" r="4.5" fill="#2f9e44"/>
 <rect x="526" y="10" width="12" height="12" fill="#2f9e44"/>
 <text x="544" y="20" font-size="12" fill="#1f2933">Credit line</text>
 </svg>
