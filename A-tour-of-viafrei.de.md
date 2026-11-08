@@ -160,7 +160,18 @@ would rather be told.
 | ![The Hamburg page on a phone](images/site/mobile-hamburg.jpg) | ![The Köln page in dark mode](images/site/dark-koeln.jpg) |
 
 Every page works at phone width, follows your system's dark mode, and holds its
-contrast in both themes.
+contrast in both themes. On a phone a page opens with what it is about: a motorway,
+place or station page with its traffic light, its count and the first items. At
+1024 px and wider (since server 2.5.17) the pages are a dashboard: the items in one
+column, a map beside them that stays in view, each item linked to its mark.
+
+### Open a station, even an underground one
+
+Every railway station has a page with its departure board (refreshed every minute
+while the tab is visible), its lifts and escalators, its platforms and the stops around
+it with their own live departures. Since server 2.5.14 U-Bahn and Stadtbahn stations
+have pages too, found through OpenStreetMap. "Use my location" while you stand at a
+station, a fuel or charging station or a rest area opens that place's page.
 
 ### Then hand it to your assistant
 

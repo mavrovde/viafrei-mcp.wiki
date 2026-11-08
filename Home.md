@@ -5,9 +5,10 @@ English, get a real answer from official sources — no API key, no account, no
 plumbing.**
 
 ViaFrei is a hosted [Model Context Protocol](https://modelcontextprotocol.io)
-server. It takes twenty-one open datasets from sixteen publishers — Autobahn
-GmbH, Deutsche Bahn, DWD, DELFI, BKG, GeoNames, OpenStreetMap, MTS-K and the
-rest — and exposes them to any AI assistant as **24 tools, 10 resources, 2
+server. It reads 256 open datasets — from the Autobahn GmbH, Deutsche Bahn,
+DWD, DELFI, the Bundesnetzagentur, charge-point operators, Länder and cities, BKG,
+GeoNames, OpenStreetMap, MTS-K and the rest, each listed with its licence in
+[SOURCES.md](https://github.com/mavrovde/viafrei-mcp/blob/main/SOURCES.md) — and exposes 253 of them to any AI assistant as **24 tools, 10 resources, 2
 resource templates and 9 prompts**. This repository holds the small stdio
 bridge (`npx viafrei`) for clients that cannot speak HTTP; most clients connect
 straight to the endpoint and need no package at all.
