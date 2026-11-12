@@ -1,7 +1,7 @@
 # Tools at a glance
 
 **24 tools, 10 resources, 2 resource templates, 9 prompts — the catalogue of
-server 2.5.20 (2026-11-07).**
+server 2.6.12 (2026-11-12), unchanged since server 2.5.20.**
 
 The running server is the only source of truth: connect any MCP client and call
 `tools/list`. This page is a readable copy of that snapshot, written for a person

@@ -3,13 +3,13 @@
 > **These are intentions, not commitments. There are no dates on this page, and
 > nothing here is a promise.** Priorities change, a data licence can close a door,
 > and a feed that looked ready can turn out not to be. What is real today is the
-> catalogue on the running server — **22 tools** at version 2.2.14 — and
+> catalogue on the running server — **24 tools** at version 2.6.12 — and
 > **[[Tools at a glance]]** describes that. Everything below may change, slip or
 > be dropped.
 
 ## Where it stands
 
-The 2.2 line is complete. In short, what the releases so far brought:
+Releases up to the 2.6 line are out. In short, what they brought:
 
 | Line | What it added |
 |---|---|
@@ -19,12 +19,22 @@ The 2.2 line is complete. In short, what the releases so far brought:
 | 2.0 | a site that follows your location: the cards of one place, place pages, a news page |
 | 2.1 | new national feeds through Mobilithek, the motorway pages, seven site languages |
 | 2.2 | cities and Länder in their own words (city traffic, roadworks and parking from their open data), lorry restrictions and priority routes, step-free stops and platforms |
+| 2.3 | roadworks on Bundes- and Landesstraßen in Hessen and North Rhine-Westphalia, the motorway's short-notice works, more charging operators, MCP error codes as the specification writes them |
+| 2.4 | road entries that say where, which way and when; charging by operator and power band; truck-parking occupancy; a page for every station |
+| 2.5 | a whole railway station in one answer (`describe_station`), chargers for electric lorries, lifts and entrances at Berlin and Brandenburg stops, a live map on viafrei.de |
+| 2.6 | a new server in Germany, reached through Cloudflare, with the same address and tools; a steadier site under load |
 
 The details of every release are in the
 [CHANGELOG](https://github.com/mavrovde/viafrei-mcp/blob/main/CHANGELOG.md) and
 on the [releases page](https://github.com/mavrovde/viafrei-mcp/releases). How
 well the answers hold up is measured in large rounds of real questions against
 production: see **[[Test rounds]]**.
+
+## The plans written for 2.3 and 2.4
+
+The two sections below are the plans as they were written before those lines
+started, kept as written. What each release actually shipped is in the
+[CHANGELOG](https://github.com/mavrovde/viafrei-mcp/blob/main/CHANGELOG.md).
 
 ## 2.3 — fix what the rounds found, more sources, more languages
 
