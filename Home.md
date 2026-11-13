@@ -5,7 +5,7 @@ English, get a real answer from official sources — no API key, no account, no
 plumbing.**
 
 ViaFrei is a hosted [Model Context Protocol](https://modelcontextprotocol.io)
-server. It draws on 272 open datasets, 258 of them held today — from the Autobahn GmbH, Deutsche Bahn,
+server. It draws on 276 open datasets, 262 of them held today — from the Autobahn GmbH, Deutsche Bahn,
 DWD, DELFI, the Bundesnetzagentur, charge-point operators, Länder and cities, BKG,
 GeoNames, OpenStreetMap, MTS-K and the rest, each listed with its licence in
 [SOURCES.md](https://github.com/mavrovde/viafrei-mcp/blob/main/SOURCES.md) — and answers from them to any AI assistant through **24 tools, 10 resources, 2
@@ -62,7 +62,7 @@ Full walkthrough per client: **[[Connecting your assistant]]**.
 | Rail departures | next departures with delays, platforms, cancellations | `get_train_departures` |
 | Bus, tram and other stops | planned departures from any stop — **listed, but returns no departures until the national timetable is loaded**; use `get_train_departures` for DB stations meanwhile | `get_departures` |
 | Step-free access | are the lifts and escalators at a station working | `check_station_facilities` |
-| Local transport | is a region's public transport running normally | `check_transit_disruption` |
+| Local transport | is a region's (or a line's area's) public transport running normally | `check_transit_disruption` |
 | Weather warnings | official DWD warnings in force for a place | `check_weather_warnings` |
 | Rules | zones, speed, winter tyres, alcohol, tolls, equipment, EVs | `get_driving_rules` |
 | Places | a name, a business, an address, a coordinate, what is near it | `find_place`, `find_poi`, `find_address`, `describe_location`, `find_nearby` |

@@ -47,7 +47,7 @@ There is **fair use** and there are **per-tool ceilings**. The ceilings are
 documented because they are part of the tool contract; the fair-use line is not a
 number, and inventing one here would be worse than saying so.
 
-**Per-tool ceilings** (read from the tool schemas of server 2.6.12):
+**Per-tool ceilings** (read from the tool schemas of server 2.6.14):
 
 | tool | ceiling |
 |---|---|
@@ -63,7 +63,7 @@ number, and inventing one here would be worse than saying so.
 | `find_place` | ≤ 10 results, radius ≤ 200 km |
 | `find_poi` | ≤ 25 results, radius ≤ 50 km |
 | `find_address` | ≤ 5 results |
-| `find_speed_cameras` | radius ≤ 25 km, ≤ 50 cameras |
+| `find_speed_cameras` | radius ≤ 25 km, ≤ 50 cameras per block (official lists, OpenStreetMap) |
 | `describe_station` | ≤ 10 departures |
 | `get_train_departures` | ≤ 15 departures, window ≤ 120 min |
 | `get_departures` | ≤ 15 departures, window ≤ 24 h, up to 3 days ahead |
