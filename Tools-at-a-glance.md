@@ -1,10 +1,11 @@
 # Tools at a glance
 
 **24 tools, 10 resources, 2 resource templates, 9 prompts — the catalogue of
-server 2.6.14 (2026-11-13).** Since server 2.6.12 no tool was added or removed;
-`check_transit_disruption` takes a line, `find_speed_cameras` reads three more
-cities and OpenStreetMap's fixed cameras, and `describe_station` takes DB's own
-departure board at the large stations.
+server 2.6.15 (2026-11-13).** Since server 2.6.12 no tool was added or removed;
+in 2.6.13 and 2.6.14 `check_transit_disruption` came to take a line,
+`find_speed_cameras` to read three more cities and OpenStreetMap's fixed cameras, and
+`describe_station` to take DB's own departure board at the large stations. 2.6.15
+changed no tool.
 
 The running server is the only source of truth: connect any MCP client and call
 `tools/list`. This page is a readable copy of that snapshot, written for a person

@@ -3,7 +3,7 @@
 > **These are intentions, not commitments. There are no dates on this page, and
 > nothing here is a promise.** Priorities change, a data licence can close a door,
 > and a feed that looked ready can turn out not to be. What is real today is the
-> catalogue on the running server — **24 tools** at version 2.6.14 — and
+> catalogue on the running server — **24 tools** at version 2.6.15 — and
 > **[[Tools at a glance]]** describes that. Everything below may change, slip or
 > be dropped.
 
@@ -22,7 +22,7 @@ Releases up to the 2.6 line are out. In short, what they brought:
 | 2.3 | roadworks on Bundes- and Landesstraßen in Hessen and North Rhine-Westphalia, the motorway's short-notice works, more charging operators, MCP error codes as the specification writes them |
 | 2.4 | road entries that say where, which way and when; charging by operator and power band; truck-parking occupancy; a page for every station |
 | 2.5 | a whole railway station in one answer (`describe_station`), chargers for electric lorries, lifts and entrances at Berlin and Brandenburg stops, a live map on viafrei.de |
-| 2.6 | a new server in Germany, reached through Cloudflare, with the same address and tools; a steadier site under load; speed-camera lists from more cities and from OpenStreetMap; punctuality asked by line |
+| 2.6 | the same address and tools throughout; a steadier site under load; speed-camera lists from more cities and from OpenStreetMap; punctuality asked by line; fuel prices fetched when someone asks |
 
 The details of every release are in the
 [CHANGELOG](https://github.com/mavrovde/viafrei-mcp/blob/main/CHANGELOG.md) and

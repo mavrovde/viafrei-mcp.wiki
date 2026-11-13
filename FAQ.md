@@ -47,7 +47,7 @@ There is **fair use** and there are **per-tool ceilings**. The ceilings are
 documented because they are part of the tool contract; the fair-use line is not a
 number, and inventing one here would be worse than saying so.
 
-**Per-tool ceilings** (read from the tool schemas of server 2.6.14):
+**Per-tool ceilings** (read from the tool schemas of server 2.6.15):
 
 | tool | ceiling |
 |---|---|
