@@ -3,6 +3,7 @@
 - [[Home]]
 - [[A tour of viafrei.de]]
 - [[Connecting your assistant]]
+- [[Run the server yourself]]
 - [[Tools at a glance]]
 - [[Roadmap]]
 - [[FAQ]]
