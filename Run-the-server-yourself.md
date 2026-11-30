@@ -40,8 +40,8 @@ docker run --read-only --tmpfs /tmp -p 127.0.0.1:8787:8787 \
 ```
 
 `-e VIAFREI_API_KEY` with no value passes the variable from your shell, so the key
-does not land in your shell history. The image runs as uid 10001 with a read-only
-root file system, writes only log lines to stdout, and listens on port 8787.
+does not land in your shell history. The image runs as uid 10001 and needs only /tmp writable,
+writes only log lines to stdout, and listens on port 8787.
 
 `MCP_HOST=0.0.0.0` is needed inside the container so the published port reaches
 it, and a bind beyond loopback is refused unless `MCP_ALLOW_PUBLIC=1` is set,
